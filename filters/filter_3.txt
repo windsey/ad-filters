@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-11-29T07:10:20.197Z
+! Last modified: 2026-11-29T20:25:42.519Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -857,6 +857,7 @@
 ||analytics.algoepico.net^
 ||analytics.bitrix.info^
 ||analytics.cloudron.io^
+||analytics.csasecurityapp.com^
 ||analytics.ext.go-tellm.com^
 ||analytics.google.com^
 ||analytics.htmedia.in^
