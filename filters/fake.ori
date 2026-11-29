@@ -6,10 +6,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 28 Nov 2026 14:49 UTC
-! Version: 2026.1128.1449.43
+! Last modified: 28 Nov 2026 22:50 UTC
+! Version: 2026.1128.2250.23
 ! Syntax: AdBlock
-! Number of entries: 10698
+! Number of entries: 10699
 !
 ||acc.accgn.com^
 ||webtrader.aeratiqos.com^
@@ -1614,6 +1614,7 @@
 ||bitaiapp.pro^
 ||bitcoin-pharmacy.com^
 ||bitcoin-xact.fr^
+||bitcoin360ai.com^
 ||bitcoineer.ai^
 ||bitcoinera.app^
 ||bitcoinera.com^
@@ -2468,6 +2469,7 @@
 ||daunstore.com^
 ||davanu.com^
 ||davelectro.com^
+||davesbiomarkt.de^
 ||david-pauli24.de^
 ||davishop.de^
 ||dawahandel.de^
@@ -2724,7 +2726,6 @@
 ||dincovurshop.com^
 ||dinosaurier.store^
 ||dinosupplies.to^
-||directepargne.com^
 ||direkt-ebike.de^
 ||direkt-fahrrad-roller.de^
 ||direkt-med.de^
@@ -6058,7 +6059,6 @@
 ||lovandi.eu^
 ||love-roses.com^
 ||lovefransk.click^
-||loveideaet.click^
 ||loveisfreedomstore.com^
 ||loveknitzab.click^
 ||lovethefleamarket.com^
@@ -6326,6 +6326,7 @@
 ||mediaeffect-ug.de^
 ||mediafritz.com^
 ||mediamarkit.de^
+||mediamarkt-gg.de^
 ||mediamigo.net^
 ||mediaplus.shop^
 ||mediaxim.com^
@@ -6496,7 +6497,6 @@
 ||miioshop.com^
 ||mikewatch2.com^
 ||milano-pizzaservice-neumarkt.de^
-||milaravibes.de^
 ||milentech.com^
 ||militaerbedarf.com^
 ||millaura.com^
@@ -8334,6 +8334,7 @@
 ||salesnolenslandscaping.com^
 ||salesportshoe.com^
 ||salestore-vip.shop^
+||salestores.shop^
 ||salevenum-eu.com^
 ||saleworkshopequip.com^
 ||salmingchile.com^
