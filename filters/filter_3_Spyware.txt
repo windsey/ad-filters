@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-01T01:50:06.128Z
+! Last modified: 2026-12-02T02:05:09.445Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,7 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||pv-track.venatus.com^
 ||cdn.diginetica.net^
 ||clerk-telemetry.com^
 ||ghtinc.com^
@@ -119652,6 +119653,7 @@ directtrack.*.js
 .histats.*.js
 .hit.gemius.*.js
 .hit.stat24.
+||otel-collector.lo.lenta.tech^
 ||pisano.com.tr^
 ||o11y-proxy-otel-frontend.meli.com^
 ||mon.avito.ru^

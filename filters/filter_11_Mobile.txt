@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-01T01:49:57.603Z
+! Last modified: 2026-12-02T02:05:01.424Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -963,6 +963,9 @@
 @@||auto-api.yelp.com
 /m.realgfporn.com\/[a-z]{1,13}[0-9]{1,13}[a-z]{1,13}.js/
 ||https-filtering-check.adtidy.org^
+||adimage.bwton.com^
+||adwangmail.com^
+||bid.buluken.com^
 ||api.plyair.com^
 ||us.*.qwadro.com^
 ||gamaibids.com^

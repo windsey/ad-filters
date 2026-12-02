@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-01T01:50:02.782Z
+! Last modified: 2026-12-02T02:05:06.388Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -824,7 +824,9 @@
 ||afraidlanguage.com^
 ||agencysignals.com^
 ||agkn.com^
+||agt.p.360.cn^
 ||ah-ha.com^
+||ahacdn.me^
 ||ahalogy.com^
 ||aheadday.com^
 ||aim4media.com^
@@ -2864,6 +2866,7 @@
 ||servedbyopenx.com^
 ||servethis.com^
 ||services.hearstmags.com^
+||session-replay.browser-intake-datadoghq.com^
 ||session.bugsnag.kindle.amazon.dev^
 ||sessioncam.com^
 ||sexcounter.com^
