@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-02T02:05:09.445Z
+! Last modified: 2026-12-03T07:00:16.125Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,7 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||bids.ws^
 ||pv-track.venatus.com^
 ||cdn.diginetica.net^
 ||clerk-telemetry.com^
@@ -28,7 +29,6 @@
 ||anakhoki168.com^
 ||bbzyk.lol^
 ||cdiscount.top^
-||gostat.com^
 ||herogrid.com^
 ||huangpianhs.top^
 ||infonest.top^
@@ -47,7 +47,6 @@
 ||wasiz.com^
 ||yananebibuv.cc^
 ||yixiu.us^
-||ubbrobccheck20.cc^
 ||radar.snitcher.com^
 ||cdn.snitcher.com^
 ||claydar.com^
@@ -75,7 +74,6 @@
 ||qlash.in^
 ||qqcyhtl.buzz^
 ||rfvhxb5.com^
-||sesehj110.sbs^
 ||shidazuqiuappwangzhan.com^
 ||superonex.buzz^
 ||swwtj3.cyou^
@@ -171,7 +169,6 @@
 ||mradx.net^
 ||api.tblcontent.com^
 ||getjan.io^
-||lkqivtsnfvriw.website^
 ||fireanalytics.firestream.to^
 ||pcx-events.revbox.co^
 ||telemetry.adsninja.ca^
@@ -574,7 +571,6 @@
 ||aisiteanalytics.com^
 ||cdnlogs.org^
 ||pushd.netky.tech^
-||hacx60.com^
 ||webpageviews.click^
 ||trafficsyncpro.com^
 ||oply.hearstapps.com^
@@ -750,7 +746,6 @@
 ||siteintercept.qualtrics.com^
 ||tjk-njk.com^
 ||tracker.insurads.com^
-||ziwelatum.com^
 ||houston.advgo.net^
 ||merchant-center-analytics.goog^
 ||pxl.knam.pro^
@@ -843,7 +838,6 @@
 ||pixel.locker2.com^
 ||analytics.trovit.com^
 ||us.tags.newscgp.com^
-||mpraven.org^
 ||rumt-zh.com^
 ||smatr.net^
 ||meet-buddy.com^
@@ -929,7 +923,6 @@
 ||eagle-insight.com^
 ||realtimely.io^
 ||t.adcell.com^
-||futureup.ru^
 ||analytics-cdiscount.com^
 ||8digits.com^
 ||tag.nifty.com^
@@ -938,7 +931,6 @@
 ||odtrtadl.com^
 ||dkotrack.com^
 ||statscollector.sd-rtn.com^
-||log.trackingio.com^
 ||google-analytics.com^
 ||iad.anm.co.uk^
 ||cdn.wgchrrammzv.com^
@@ -982,7 +974,6 @@
 ||analytics.algolia.com^
 ||t.360.audion.fm^
 ||pixel.ipinfo.io^
-||f4cebacks.com^
 ||pixmg.com^
 ||insights-collector.newrelic.com^
 ||analytics.126.net^
@@ -992,7 +983,6 @@
 ||tracker.gleanview.com^
 ||rtc.dymatrix.cloud^
 ||tracking.shaadi.com^
-||t.c-rtb.com^
 ||t.ssp.hinet.net^
 ||bb8.aotter.net^
 ||dmkt.point-ad-game.com^
@@ -1113,7 +1103,6 @@
 ||client.botchk.net^
 ||t.trsbf.com^
 ||analytics*.prezly.com^
-||gapp1.com^
 ||stlog.d.dmkt-sp.jp^
 ||dynatrace-managed.com^
 ||cdn.reproio.com^
@@ -1402,7 +1391,6 @@
 ||akstat.io^
 ||def-platform.com^
 ||geoplugin.net^
-||ktrackdata.com^
 ||connexity.net^
 ||bizrate.com^
 ||33across.com^
@@ -113733,7 +113721,6 @@
 ||api.lingx.top^
 ||app.analyzza.com^
 ||app.cdnproxy1.top^
-||app.heartbeat.chat^
 ||app.ownmailserver.com^
 ||app.tandra.uk^
 ||app.telledit.com^
@@ -114479,7 +114466,6 @@
 ||stats.attably.com^
 ||stats.audiophora.com^
 ||stats.avalu.se^
-||stats.aviaeuro.com^
 ||stats.avisboost.ch^
 ||stats.avv.nu^
 ||stats.awaclik.com^
@@ -114630,7 +114616,6 @@
 ||stats.sakhatyla.online^
 ||stats.saudadeisland.com^
 ||stats.sgdinternal.com^
-||stats.shiftfed.com^
 ||stats.simpleracer.io^
 ||stats.sjalvskattning.se^
 ||stats.steelclerk.com^
@@ -114700,9 +114685,7 @@
 ||t.scaled.llc^
 ||t.shoelace.run^
 ||t.specofrecord.org^
-||t01.capcutapp.top^
 ||t01.dramawave.app^
-||t01.pinedramaapk.com^
 ||technik.designheit.ch^
 ||think.ugc.ink^
 ||thongke.chamvn.site^
@@ -114878,7 +114861,6 @@
 ||www.tj1888.com^
 ||www.tongji3.top^
 ||www.tongjivip.com^
-||youguess.stdseek.com^
 ||ip-info.ff.avast.com^
 ||ncc.avast.com^
 ||ipm-provider.ff.avast.com^
@@ -115717,7 +115699,6 @@
 ||stats.onekivo.com^
 ||stats.openn.io^
 ||stats.openvalence.org^
-||stats.overhyped.pro^
 ||stats.peppers.work^
 ||stats.planningledger.com^
 ||stats.playedout.co.uk^
@@ -115767,7 +115748,6 @@
 ||t.calven.ai^
 ||t.campercan.net^
 ||t.canvasdiscount.com^
-||t.casatocolombo.com^
 ||t.databased.si^
 ||t.elitedomains.de^
 ||t.gutsy.so^
@@ -115914,7 +115894,6 @@
 ||evs.segwww.incident.io^
 ||scout.data.funkedigital.de^
 ||sp.data.funkedigital.de^
-||nao.kagane.to^
 ||hits.letras.mus.br^
 ||tracking.dpmlol.com^
 ||beam.telegram.hr^
@@ -116587,7 +116566,6 @@
 ||analytics.emforce.co.kr^
 ||proxima.midjourney.com^
 ||e.aimerce.ai^
-||j0v36abmdj.execute-api.us-east-1.amazonaws.com^
 ||lumberjack-metrics.razorpay.com^
 ||statistics-collector-api.listglobally.com^
 prd.api.bleacherreport.com^
@@ -116673,7 +116651,6 @@ prd.api.bleacherreport.com^
 ||tagging.on-route.nl^
 ||tagging.plissehordeurenwebshop.nl^
 ||tagging.poederbaas.com^
-||tagging.pu.nl^
 ||tagging.qminder.com^
 ||tagging.rentwereld.nl^
 ||tagging.rodimedia.nl^
@@ -116883,7 +116860,6 @@ prd.api.bleacherreport.com^
 ||telemetry.zoom.us^
 ||agi-static.indiatimes.com^
 ||fail.adr.ec^
-||t.adii.se^
 ||s.bunkr.ru^
 ||stats.bunkr.ru^
 ||logs.netflix.com^
@@ -116930,7 +116906,6 @@ prd.api.bleacherreport.com^
 ||ana.skypemeet.net^
 ||counter.best-hit.tv^
 ||analytics-op.streak.ninja^
-||track.streak.ninja^
 ||panorama.wixapps.net^
 ||msite.baidu.com^
 ||analitik.pendik.bel.tr^
@@ -117142,7 +117117,6 @@ prd.api.bleacherreport.com^
 ||analytics.languagetoolplus.com^
 ||ubt.tracking.shopee.
 ||log.classting.com^
-||hoxha.nieuwspaal.network^
 ||tracker.gamemonkey.org^
 ||tracker-v4.gamedock.io^
 ||aclog.itmedia.co.jp^
@@ -117450,7 +117424,6 @@ prd.api.bleacherreport.com^
 ||metrics.mdstrm.com^
 ||track.17goforward.com^
 ||analytics.starlink.com^
-||st-5cva8vttppvjafpc7jvj.kodik.biz^
 ||tracking.overwolf.com^
 ||d3-umami.up.railway.app^
 ||snoop.minecraft.net^
@@ -117513,7 +117486,6 @@ prd.api.bleacherreport.com^
 ||weblog.woowa.in^
 ||pra.praxis.nl^
 ||tracker.samplicio.us^
-||visit.xchina.pics^
 ||analytics.bauermedia.sk^
 ||ads-dmp-collect.*.karrotmarket.com^
 ||uplog.inews.qq.com^
@@ -117680,7 +117652,6 @@ prd.api.bleacherreport.com^
 ||log.bandi.so^
 ||ana.bandi.so^
 ||weblog.dema.mil.kr^
-||stats.seotraff.team^
 ||stats.landingi.com^
 ||trek.powtoon.com^
 ||analytics.ngs55.ru^
@@ -117702,7 +117673,6 @@ prd.api.bleacherreport.com^
 ||metricus.artlebedev.ru^
 ||pipe-collect.ebu.io^
 ||d3kyk5bao1crtw.cloudfront.net^
-||o365diagtelemetry.trafficmanager.net^
 ||api.axept.io^
 ||log.ohou.se^
 ||ab-log.datahou.se^
@@ -118243,7 +118213,6 @@ prd.api.bleacherreport.com^
 ||event.chitai-gorod.ru^
 ||event.condenastdigital.com^
 ||event.impression-neo.naver.com^
-||event.scimo.io^
 ||eventapi.sooplive.com^
 ||eventbus.intuit.com^
 ||eventlog.inspsearchapi.com^
@@ -118815,7 +118784,6 @@ prd.api.bleacherreport.com^
 ||stat.alibaba.com^
 ||stat.alloha.tv^
 ||stat.botdetector.ru^
-||stat.clickfrog.ru^
 ||stat.dealtime.com^
 ||stat.download.xunlei.com^
 ||stat.eagleplatform.com^
@@ -118913,7 +118881,6 @@ prd.api.bleacherreport.com^
 ||swa.metro.co.uk^
 ||sync.1dmp.io^
 ||sync.adap.tv^
-||sync.morgdm.ru^
 ||sysmon.kakaku.com^
 ||t-ak.hulu.com^
 ||t.451.io^
@@ -119044,7 +119011,6 @@ prd.api.bleacherreport.com^
 ||track.securedvisit.com^
 ||track.slideshare.net^
 ||track.sohu.com^
-||track.tcppu.com^
 ||track.tenjin.io^
 ||track.thesaurus.com^
 ||track.tooplay.com^
@@ -119801,7 +119767,6 @@ dlsdk.appsflyer.com^
 ||co.vaicore.site^
 ||co.vaicore.xyz^
 ||int.akisinn.info^
-||int.akisinn.me^
 ||int.akisinn.site^
 ||int.dewrain.life^
 ||int.dewrain.site^
@@ -119809,7 +119774,6 @@ dlsdk.appsflyer.com^
 ||int.vaicore.site^
 ||int.vaicore.store^
 ||int.vaicore.xyz^
-||int.vlancaa.site^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
 ||appmetrica.sovcombank.ru^
@@ -119980,7 +119944,6 @@ dlsdk.appsflyer.com^
 ||track-*.hungrypanda.co^
 ||trace-*.hungrypanda.co^
 ||ihmonitor.luckincoffee.us^
-||use-trk.monetune.com^
 ||collector-*.perimeterx.net^
 ||unisdk.proxima.nie.easebar.com^
 ||ingest.m2catalyst.com^
@@ -119999,7 +119962,6 @@ dlsdk.appsflyer.com^
 ||perseus-productanalytics.deliveryhero.net^
 ||iguazu.doordash.com^
 ||otel-mobile.doordash.com^
-||stat.apfgexfusion.com^
 ||event.bigkeyboardeasyphone.com^
 ||events-api.lyrebirdstudio.net^
 ||log.pdfbookeditor.live^
@@ -120037,7 +119999,6 @@ dlsdk.appsflyer.com^
 ||stats.*.rongnav.com^
 ||log.wigoliv.work^
 ||tracking.affattr.com^
-||log.suddenclean.com^
 ||infinario.com^
 ||log.phonefreshfix.live^
 ||log-mediation.easemobi.net^
@@ -120202,7 +120163,6 @@ dlsdk.appsflyer.com^
 ||logservice.dbankcloud.cn
 ||logs.nebulahoroscope.com^
 ||braveglobal.tv^
-||mssdk-boot.cpacutapi.com^
 ||collect.ureca-lab.com^
 ||api.abcsinsights.com^
 ||tracking.carbonatixaudio.com^
@@ -120296,13 +120256,11 @@ dlsdk.appsflyer.com^
 ||ads-image.production-public.tubi.io^
 ||user-signals.production-public.tubi.io^
 ||sonar*.xy.fbcdn.net^
-||mob2.healthtrackergroup.com^
 ||insights-categorizer-noneu.truecaller.com^
 ||event-dot-learning-piano.appspot.com^
 ||log.cleanertoolboxonline.live^
 ||amplitude.life360.com^
 ||events.swiftlycontent.net^
-||log.cleandesigner.live^
 ||mob2.healthapplines.com^
 ||client-telemetry.hingeprod.net^
 ||events-api.towneers.prod.data.krmt.io^
@@ -120322,7 +120280,6 @@ dlsdk.appsflyer.com^
 ||opentelemetry-collector.shared-services.us-east-1.general.prod.wildlife.io^
 ||log-verify.mob.com^
 ||app-analytics-services.com^
-||sg.log.ulivetv.net^
 ||events.funnelish.com^
 ||analytics.app.funnelish.com^
 ||analytics.starmakerstudios.com^
@@ -120355,8 +120312,6 @@ dlsdk.appsflyer.com^
 ||event-collector.moviesanywhere.com^
 ||us-east-1.paa-reporting-advertising.amazon^
 ||analytics.nianticlabs.com^
-||tracker.ulivetv.net^
-||trackernew.ulivetv.net^
 ||gamestats.easybrain.com^
 ||am.yahoo.co.jp^
 ||b99.yahoo.co.jp^
@@ -120377,7 +120332,6 @@ dlsdk.appsflyer.com^
 ||tracking.viewlift.com^
 ||events.prd.api.discomax.com^
 ||analytics-gateway.delta.dp.lightricks.com^
-||log.bloodsugars.live^
 ||logservice1.dbankcloud.cn^
 ||open.oneplus.net^
 ||analytics-api.samsunghealthcn.com^
@@ -120720,10 +120674,7 @@ dlsdk.appsflyer.com^
 ||mobileapptracking.com^
 ||ilyonanalytics.herokuapp.com^
 ||gcm.ksmobile.com^
-||sdk.stats-locations.com^
 ||config.safedk.com^
-||elephantdata.net^
-||sdks.stats-locations.com^
 ||imp.startappservice.com^
 ||ploy.batmobi.net^
 ||an.batmobi.net^
@@ -121005,6 +120956,7 @@ dlsdk.appsflyer.com^
 ||allthelogs.com^
 ||alltypo.com^
 ||alluringbucket.com^
+||allycode.com^
 ||allycoop.com^
 ||almondbuns.com^
 ||alohamiles.com^
@@ -121163,6 +121115,7 @@ dlsdk.appsflyer.com^
 ||biocatalysts.net^
 ||biologylog.com^
 ||biotechnologysciences.com^
+||birdskeeper.com^
 ||birthdaybelief.com^
 ||biscuitbox.net^
 ||biztoolsbrief.com^
@@ -121201,6 +121154,7 @@ dlsdk.appsflyer.com^
 ||boldbars.com^
 ||bonuscomplex.com^
 ||bookbeef.com^
+||bookroadtest.com^
 ||boomboomcloud.com^
 ||boostbehavior.com^
 ||boredcrown.com^
@@ -121384,6 +121338,7 @@ dlsdk.appsflyer.com^
 ||cloverkeys.com^
 ||clumsycar.com^
 ||clutchcourses.com^
+||coachingalerts.com^
 ||coalkitchen.com^
 ||coalmerchants.com^
 ||coastersim.com^
@@ -121974,6 +121929,7 @@ dlsdk.appsflyer.com^
 ||gracefulmilk.com^
 ||grainmass.com^
 ||gramcaptain.com^
+||grammarbaby.com^
 ||grandfatherguitar.com^
 ||grandkingdom.com^
 ||granlite.com^

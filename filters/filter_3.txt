@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-02T02:05:06.388Z
+! Last modified: 2026-12-03T07:00:10.281Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -1784,6 +1784,7 @@
 ||gothamads.com^
 ||gotraffic.net^
 ||gp.dejanews.com^
+||grammarbaby.com^
 ||grandfatherguitar.com^
 ||granlite.com^
 ||grapeshot.co.uk^
@@ -2452,6 +2453,7 @@
 ||orionember.com^
 ||ota.cartrawler.com^
 ||otheve.beacon.qq.com^
+||otidapi.com^
 ||otto-images.developershed.com^
 ||ourdreamstaticpages.pages.dev^
 ||outbrain.com^
@@ -2475,6 +2477,7 @@
 ||pageranktop.com^
 ||painstakingpickle.com^
 ||paleleaf.com^
+||pangle.io^
 ||panickypancake.com^
 ||panoramicplane.com^
 ||parachutehome.sjv.io^
@@ -3362,6 +3365,7 @@
 ||understoodocean.com^
 ||undertone.com^
 ||unidentifiedanalytics.web.app^
+||unifybots.com^
 ||unloadyourself.com^
 ||unruly.co^
 ||unrulymedia.com^
