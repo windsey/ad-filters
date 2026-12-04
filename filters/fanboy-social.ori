@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612040740
+! Version: 202612042028
 ! Title: Fanboy's Social Blocking List
-! Last modified: 04 Dec 2026 07:40 UTC
+! Last modified: 04 Dec 2026 20:28 UTC
 ! Expires: 4 days (update frequency)
-! Commit: b424e09460bd7f356e13e77fe988756bfc31c9cb
+! Commit: e2e2cda4e56014bd29fb2d30e7f1649ec62519c0
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -12124,6 +12124,8 @@ natlawreview.com##.view-footer
 ndtv.com##.vj_copy-i
 motorsport.tv##.vjs-icons-bar
 dailymail.co.uk##.vjs-social-controls
+vectorwire.ai##.vw-footer-socials
+vectorwire.ai##.vw-shareinline
 amgreatness.com##.w-full.mb-10
 military.com,polygon.com##.w-google-addus-btn
 androidpolice.com,babygaga.com,backyardboss.net,carbuzz.com,cbr.com,collider.com,dualshockers.com,footballfancast.com,footballleagueworld.co.uk,gamerant.com,givemesport.com,hardcoregamer.com,hotcars.com,howtogeek.com,makeuseof.com,moms.com,movieweb.com,pocket-lint.com,pocketnow.com,screenrant.com,simpleflying.com,thegamer.com,therichest.com,thesportster.com,thethings.com,thetravel.com,topspeed.com,xda-developers.com##.w-google-addus-btn--article-header-variants

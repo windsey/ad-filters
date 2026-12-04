@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-04T07:49:09.844Z
+! Last modified: 2026-12-04T20:42:34.367Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -106,6 +106,7 @@
 ||d.6xw.com^
 ||itadapi.ithome.com.tw^
 /^(mon|tue|wed|thu|fri|sat|sun)\d{1,2}\.\w{2}\d{1,6}\w{4}\.com$/
+||ssp.qq.com^
 ||s3-nl-01.mangabuddy.in^
 ||wap.qqbiquge.net^
 ||fc.3dmgame.com^
@@ -149,7 +150,12 @@
 ||gp3p62y644.com^
 ||volleyball32.com^
 ||udyfuqdqndbwef.com^
+||67pu1g7bix.com^
+||t77uhajw5f.com^
 ||aar2axdd3.com^
+||of224usrpq.com^
+||riilowasuc.icu^
+||o1k24yedr3.com^
 ||qfc8iw6zn.com^
 ||45myi5mxf.com^
 ||wondering12.com^
