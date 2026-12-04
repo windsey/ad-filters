@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-03T07:00:16.125Z
+! Last modified: 2026-12-04T07:49:17.657Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,8 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||pv-track.pxtrkapp.com^
+||nmgassets.com^
 ||bids.ws^
 ||pv-track.venatus.com^
 ||cdn.diginetica.net^
@@ -113477,6 +113479,8 @@
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||observability.x5.ru^
+||pixel-pinger.aistrm.net^
 ||telemetry.*.oraclecloud.com^
 ||events.*.oci.oraclecloud.com^
 ||logging.*.oci.oraclecloud.com^
@@ -118430,7 +118434,6 @@ prd.api.bleacherreport.com^
 ||logql.yahoo.co.jp^
 ||logs.51cto.com^
 ||logs.gaana.com^
-||logs.insight.rapid7.com^
 ||logs.ntvplus.tv^
 ||logs.spilgames.com^
 ||logtake.weidian.com^
@@ -119776,6 +119779,7 @@ dlsdk.appsflyer.com^
 ||int.vaicore.xyz^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
+||model-api.learnings.ai^
 ||appmetrica.sovcombank.ru^
 ||pp3-sdkdata-v2.profilepassport.jp^
 ||lw-c-log.lastwarapp.net^
@@ -121339,6 +121343,7 @@ dlsdk.appsflyer.com^
 ||clumsycar.com^
 ||clutchcourses.com^
 ||coachingalerts.com^
+||coachingprep.com^
 ||coalkitchen.com^
 ||coalmerchants.com^
 ||coastersim.com^
@@ -121443,6 +121448,7 @@ dlsdk.appsflyer.com^
 ||crickball.com^
 ||crimsonmeadow.com^
 ||critictruck.com^
+||crochetboxes.com^
 ||crochetdivas.com^
 ||crookedcreature.com^
 ||crossseasent.com^
@@ -121524,6 +121530,7 @@ dlsdk.appsflyer.com^
 ||deltadigs.com^
 ||deluxecrate.com^
 ||demorewards.com^
+||dentrib.com^
 ||dependenttrip.com^
 ||deployinput.com^
 ||derbypops.com^
@@ -121566,6 +121573,7 @@ dlsdk.appsflyer.com^
 ||dockerverse.com^
 ||documentstock.com^
 ||dodgebugs.com^
+||doeeyeddear.com^
 ||dogcollarfavourbluff.com^
 ||dollarbouquet.com^
 ||dollardelta.com^
