@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-05T07:30:05.825Z
+! Last modified: 2026-12-05T20:21:21.268Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -681,6 +681,8 @@
 ||adserver.virginmedia.com^
 ||adserver.waggonerguide.com^
 ||adserver01.de^
+||adserver1-images.backbeatmedia.com^
+||adserver1.backbeatmedia.com^
 ||adserverplus.com^
 ||adserverpub.com^
 ||adserversolutions.com^
@@ -971,7 +973,6 @@
 ||b.videoamp.com^
 ||b3.videoamp.com^
 ||ba.afl.rakuten.co.jp^
-||backbeatmedia.com^
 ||backtension.com^
 ||bagave.com^
 ||bagsurprise.com^
@@ -1137,6 +1138,7 @@
 ||bubblyaction.com^
 ||buddycanvas.com^
 ||bugpuk.ru^
+||bullseye.backbeatmedia.com^
 ||buysellads.com^
 ||buzzonclick.com^
 ||bwp.download.com^
