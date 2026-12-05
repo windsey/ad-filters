@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking List
 ! Description: Blocks domains related to analytics, diagnostics, metrics, location, and public IP detection.
-! Version: 1.0.5.64
+! Version: 1.0.5.67
 ! Homepage: https://github.com/ShadowWhisperer/BlockLists
-! Last modified: 2026-12-03T20:13:22.384Z
+! Last modified: 2026-12-05T06:17:45.084Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -14,8 +14,8 @@
 #
 #    File: Tracking
 #    Info: Analytics, Diagnostics, Metrics, Public IP, Location
-# Domains: 134,479
-# Updated: 12/3/2026  14:06 (2:06 PM CST)
+# Domains: 134,489
+# Updated: 12/4/2026  23:45 (11:45 PM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -4701,6 +4701,7 @@
 ||analytics.143614.xyz^
 ||analytics.163.com^
 ||analytics.16e.be^
+||analytics16-normal-useast8.tiktokw.us^
 ||analytics.1789.fr^
 ||analytics.17k.com^
 ||analytics.17-solutions.net^
@@ -9419,6 +9420,7 @@
 ||analytics.globalreach.com^
 ||analytics.global.sky.com^
 ||analytics.globalsupplysystem.org^
+||analytics.global-websystem.net^
 ||analytics.globetrotter.de^
 ||analytics.globit.com^
 ||analytics.gloeckle-direct.de^
@@ -15356,6 +15358,7 @@
 ||analytics.slashdotmedia.com^
 ||analytics.slash-networks.org^
 ||analytics.slatersolutions.be^
+||analytics.slavecity.com^
 ||analytics.slavlee.de^
 ||analytics.slbsltd.co.uk^
 ||analytics.sleepoutfitters.com^
@@ -17155,6 +17158,7 @@
 ||analytics.vivoqui.it^
 ||analytics.vivun.com^
 ||analytics.vivy.app^
+||analytics.vixcloud.cc^
 ||analytics.vixio.support^
 ||analytics.vizcart.io^
 ||analytics.vizer.tech^
@@ -18937,6 +18941,7 @@
 ||api.livvan.com.br^
 ||api.lmbconstructionservices.com^
 ||apiloans.skyblue.com.br^
+||api-location.sunlogin.oray.com^
 ||api.locoscooters.ie^
 ||api-log-analytics.cloud.toast.com^
 ||api.logerp.com.br^
@@ -23517,6 +23522,7 @@
 ||cdn.awesure.co^
 ||cdna.zopa.com^
 ||cdn.bambouresort.com^
+||cdnbasket.net^
 ||cdnbbl.kotak.com^
 ||cdnbbw.kotak.com^
 ||cdnbc-logs.hangseng.com^
@@ -23714,6 +23720,7 @@
 ||cdn.virtuoussoftware.com^
 ||cdn.vmzqqmlpwwmazjnio.com^
 ||cdnweb.aoscdn.com^
+||cdnwidget.com^
 ||cdnx.baiadellesirene.it^
 ||cdnx.capogrossocamerota.it^
 ||cdnx.hotelbaiadidiamante.it^
@@ -40141,6 +40148,7 @@
 ||gmn.gloo.com^
 ||gmreg5.net^
 ||gms.greatschools.org^
+||gmss.use2.prd.api.discomax.com^
 ||gmtrack.net^
 ||gmt.reactuniverseconf.com^
 ||gmtr.gargiuloemaiello.com^
@@ -46083,6 +46091,7 @@
 ||hub.simplycris.com^
 ||hub.spaceaustralia.com.au^
 ||hubspotanalytics.com^
+||hubspoteventtracking-na2.net^
 ||hub.thevibelabs.com^
 ||hub.trippyboys.com^
 ||hub.ultra-complex.com^
@@ -46513,7 +46522,6 @@
 ||idriskoc.com^
 ||id.rlcdn.com^
 ||idrove.it^
-||ids.cdnwidget.com^
 ||idsequoia.ai^
 ||idsfq.katespade.de^
 ||ids-irl.abb.com^
@@ -46826,6 +46834,7 @@
 ||increasingly.co^
 ||ind-aly-1.firsthive.com^
 ||indexa-matomo.up.railway.app^
+||index-exchange-staging.workers.dev^
 ||indexplorer.fr^
 ||indexstat.index.hu^
 ||indexstats.com^
@@ -50132,6 +50141,7 @@
 ||licensinginsights.ascap.com^
 ||licili.de^
 ||licili.io^
+||li.cnn.com^
 ||lida.entyrecare.com^
 ||lida.pflegewegweiser.ch^
 ||lid.cdn.lexipol.com^
@@ -55337,6 +55347,7 @@
 ||log2-useast2a.musical.ly^
 ||log2.user-clicks.com^
 ||log30.makeshop.co.kr^
+||log3.radiko.jp^
 ||log4.nl^
 ||log-720ad60f.afirme.com^
 ||log7.citibusinessonline.com^
@@ -55397,6 +55408,7 @@
 ||log.cloudtec.ch^
 ||log.cmbchina.com^
 ||log.codemarketing.cloud^
+||logcollect01.apl01.spmode.ne.jp^
 ||logcollector.entreda.com^
 ||logconfig.polarisoffice.com^
 ||log-content23.bmo.com^
@@ -59668,6 +59680,7 @@
 ||matomo.mzibo.net^
 ||matomo.n2.agency^
 ||matomo.n3xs.io^
+||matomo.n4.hu^
 ||matomo.nada.de^
 ||matomo.naehmaschinen-welt.de^
 ||matomo.nageler.info^
@@ -69896,6 +69909,7 @@
 ||mncvfly3qtrk.com^
 ||mndtrk.com^
 ||mnefl.viasox.com^
+||m.neostarfield.com^
 ||mngr.plantimax.pl^
 ||mnjvh.tipperarycrystal.ie^
 ||mn.mankaakura.com^
@@ -73021,10 +73035,6 @@
 ||optimix.cn^
 ||optimizeanalytics.com^
 ||optimize.eneatec.com^
-||optimize.ly^
-||optimizely.com^
-||optimizely.co.uk^
-||optimizely-edge.com^
 ||optimizely.samsara.com^
 ||optimizely.wsj.com^
 ||optimost.com^
@@ -73232,6 +73242,7 @@
 ||ota.mistergreen.nl^
 ||ota.re-covers.nl^
 ||otdor.theprofitlab.biz^
+||otel-collector.reliability.smartnews.net^
 ||otel-edge.dashapi.com^
 ||otel-gw.booking.com^
 ||otel-hfo.fareharbor.engineering^
@@ -73818,7 +73829,6 @@
 ||pdaqa.fitmycar.co.nz^
 ||pdareviewspot.com^
 ||p.data.cctv.com^
-||pd.cdnwidget.com^
 ||pd.claranet.com^
 ||pdc.pool-discount.at^
 ||pdf.3djake.de^
@@ -78841,7 +78851,6 @@
 ||pix2.services.tvn.pl^
 ||pix.airbusgroup.com^
 ||pixanalytics.com^
-||pix.cdnwidget.com^
 ||pixel.500pratas.com.br^
 ||pixel-580839345669.us-central1.run.app^
 ||pixel.academiadeterapias.com.br^
@@ -78880,7 +78889,6 @@
 ||pixel.casponline.com.br^
 ||pixel.catrts.com^
 ||pixel.ccolector.com^
-||pixel.cdnwidget.com^
 ||pixel.cefaleiaparafisioterapeutas.com^
 ||pixel.cerescanali.com^
 ||pixel.chaty.app^
@@ -82994,8 +83002,6 @@
 ||reports.yellowbook.com^
 ||report.tantanapp.com^
 ||report-uri.cloudflare.com^
-||report-uri.com^
-||report-uri.io^
 ||reportus.parallels.com^
 ||report.voltreffer.media^
 ||reportwest-midas.codmwest.com^
@@ -83628,6 +83634,7 @@
 ||rpbpo.armra.com^
 ||rpc.bestprice.gr^
 ||rp.circleback.ai^
+||rpctrk.com^
 ||rpdata.mapadelareconquista.online^
 ||rpf00trk.com^
 ||rpfkgf.volksfreund.de^
@@ -83679,6 +83686,7 @@
 ||rrmumu.lojaminasdepresentes.com.br^
 ||rrss.abc.es^
 ||rrtng.brickwar2.com^
+||rr-tracksvr.com^
 ||rs2.akamaii.eu^
 ||rsavc.travelpro.com^
 ||rsb.auto88.com^
@@ -84640,7 +84648,6 @@
 ||salecycle.com^
 ||sale.eknojoresirat.shop^
 ||salepower24.pl^
-||sales.accredible.com^
 ||sales.adthena.com^
 ||salesaladin.com^
 ||sales.alloy.co^
@@ -98640,7 +98647,6 @@
 ||sp.freep.com^
 ||sp.funandnews.de^
 ||sp.fussballfieber.de^
-||spfy-pxl.archive-digger.com^
 ||sp.genial.ly^
 ||spghr.com^
 ||sp.gilt.com^
@@ -98873,7 +98879,6 @@
 ||sp.valumart.ca^
 ||sp.vcstar.com^
 ||sp.visaliatimesdelta.com^
-||sp.vtex.com^
 ||sp.wausaudailyherald.com^
 ||sp.wisconsinrapidstribune.com^
 ||sp-wukong-tracker.b-cdn.net^
@@ -122117,6 +122122,7 @@
 ||t.itgigant.nl^
 ||titoboard-ss.zavydeals.com^
 ||tit.savernakeknives.co.uk^
+||tivan.video.yahoo.com^
 ||tivipdd.buscamed.com^
 ||t.iwearhyspecs.ca^
 ||t.iwearhyspecs.com^
@@ -123091,6 +123097,7 @@
 ||trace.uhlhosting.ch^
 ||tracify.ai^
 ||tracingsampler-events.g.ebay.com^
+||tracing.squarespace.com^
 ||tracing.yelp.com^
 ||track.01icon.hk^
 ||track.10am-club.de^
@@ -124275,6 +124282,7 @@
 ||tracking.lavazzapro.de^
 ||tracking.lcsdriven.com^
 ||tracking.lead-plus.jp^
+||tracking.leeep.jp^
 ||tracking.legalnysoft.pl^
 ||tracking.lengow.com^
 ||tracking.leoninestudios.com^
@@ -124992,6 +125000,7 @@
 ||track.myalarmcenter1.com^
 ||trackmyapp.com^
 ||track.myautosweetstats.com^
+||track.mydesi2.club^
 ||track.mysalezone.com^
 ||trackmytarget.com^
 ||track.myvoice-surveys.com^
@@ -125617,7 +125626,6 @@
 ||trc.agile-coding.net^
 ||tr.calofay.app^
 ||tr.capterra.com^
-||trc.archive-digger.com^
 ||tr.cartelfi.com^
 ||tr.cashfordiabetics.com^
 ||trc.bikesquare.eu^
@@ -125874,6 +125882,7 @@
 ||trk.ckw.ch^
 ||trkcliq.com^
 ||trk.clkapps.com^
+||trkclks.com^
 ||trk.completecarloans.com^
 ||trk.cosmicmedia.io^
 ||trk.cpro20.com^
@@ -125971,6 +125980,7 @@
 ||trkscs8.com^
 ||trkscs9.com^
 ||trkscs.com^
+||trk.servefilesonly.com^
 ||trk.shopstylecollective.com^
 ||trk.simbo.de^
 ||trk.software-dealz.de^

@@ -1,9 +1,10 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-04T20:42:41.025Z
+! Last modified: 2026-12-05T07:30:05.825Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
+||1-1ads.com^
 ||101com.com^
 ||180hits.de^
 ||180searchassistant.com^

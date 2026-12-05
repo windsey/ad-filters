@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-04T20:42:46.963Z
+! Last modified: 2026-12-05T07:30:12.747Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -128,7 +128,6 @@
 ||prderrordumphsm.samsungcloudsolution.com^
 ||prderrordumpssm.samsungcloudsolution.net^
 ||report.gras.samsungdm.com^
-||us-report.gras.samsungdm.com^
 ||diagmon-policy.samsungdm.com^
 ||diagmon-serviceapi.samsungdm.com^
 ||dev-apigw.samsungdmroute.com^

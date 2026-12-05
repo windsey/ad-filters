@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-04T20:42:47.134Z
+! Last modified: 2026-12-05T07:30:12.939Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -324,6 +324,7 @@
 ||vcl-brain.snssdk.com^
 ||xlog.snssdk.com^
 ||mon16-normal-alisg.tiktokv.com.www.sterenwifi.com^
+||rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com^
 ||ads.in.tiktok.com^
 ||ads.us.tiktok.com^
 ||ads-ttp2.us.tiktok.com^
@@ -360,7 +361,6 @@
 ||analytics16-normal-alisg.tiktok.com^
 ||business-api.tiktok.com^
 ||location.tiktok.com^
-||location-i18n.tiktok.com^
 ||mcs-i18n.tiktok.com^
 ||mcs-sg.tiktok.com^
 ||mcs-va.tiktok.com^
