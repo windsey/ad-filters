@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-06T07:17:46.318Z
+! Last modified: 2026-12-06T20:22:21.586Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -41,6 +41,7 @@
 ||914trk.com^
 ||a-ads.com^
 ||a.bestcontentfood.top^
+||a.gdfsnt.com^
 ||a.mktw.net^
 ||a.sakh.com^
 ||a.ucoz.net^

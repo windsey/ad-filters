@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-06T07:17:57.389Z
+! Last modified: 2026-12-06T20:22:29.215Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -3304,6 +3304,7 @@
 ||adwyze.com^
 ||adxadtracker.com^
 ||ad.xn--o9jem5iv41o982db8k.jp^
+||adx-open-service.youku.com^
 ||adxpose.com^
 ||adx.red^
 ||adxtracking.com^
@@ -7301,6 +7302,7 @@
 ||analytics.corusent.com^
 ||analytics.corvusengineering.com^
 ||analytics.coscience.nl^
+||analytics.cosfuck.com^
 ||analytics.cosine.club^
 ||analytics.cosmicstack.org^
 ||analytics.cosmino.de^
@@ -18591,6 +18593,7 @@
 ||api.desenhecomstephania.com.br^
 ||api.devecchistore.com^
 ||api-diagmon.samsungdm.com^
+||api-diagnostics.revenuecat.com^
 ||api.diarioutil.com^
 ||api.diegorial.com^
 ||api.diegosantiagopo.com.br^
@@ -25673,6 +25676,7 @@
 ||collector.xhxchange.life^
 ||collector.xhzone.live^
 ||collector.xhzone.today^
+||collector.yahoo.net^
 ||collector.zum.com^
 ||collect.pandahall.com^
 ||collect.peek-cloppenburg.at^
@@ -36929,6 +36933,7 @@
 ||events.anokha-indian.com^
 ||events.api.faire.com^
 ||events-api.negocedespros.com^
+||events.apizones.com^
 ||events.app.lumosity.com^
 ||events.asurion.com^
 ||events.ato.santander.co.uk^
@@ -38592,6 +38597,7 @@
 ||fp.passport.travel^
 ||fppbin.arbowinkel.nl^
 ||fp.pilotonline.com^
+||fp.pipopayment.us^
 ||fpplk8trk.com^
 ||fp.pottsmerc.com^
 ||fp.premierman.com^
@@ -40587,6 +40593,7 @@
 ||gscounters.eu1.gigya.com^
 ||gscounters.us1.gigya.com^
 ||gseip.hellojupiter.com^
+||gsght.com^
 ||g.sheilarocha.com^
 ||gshopboard.pl^
 ||gshqeklb.sealosbja.site^
@@ -64250,6 +64257,7 @@
 ||metrics.probiotaamericas.com^
 ||metrics.probiotaevent.com^
 ||metrics-prod.barclaycardus.com^
+||metrics-prod.suno.com^
 ||metrics.production.collecting.com^
 ||metrics.professionalequipment.com^
 ||metrics.profimed.com^
@@ -73526,6 +73534,7 @@
 ||page.taashir.shop^
 ||pageview-analytics-worker.support-67d.workers.dev^
 ||pageview.events^
+||pageviews.tray.com.br^
 ||page.your.hesta.com.au^
 ||page.your-stage.hesta.com.au^
 ||page.zng.com.br^
@@ -79105,6 +79114,7 @@
 ||pjqrr.agapexoxo.com^
 ||pjrvs.com^
 ||p.jsonify.com^
+||pjstat.com^
 ||pjtmj.miraiclinical.com^
 ||pjvwf.roseanvil.com^
 ||pjzae.hypnoschile.com^
@@ -84064,6 +84074,7 @@
 ||s20.tiktokcdn.com^
 ||s20.ucoz.net^
 ||s232.theintelligencer.com^
+||s2837020.t.eloqua.com^
 ||s2.anivetdirect.hu^
 ||s2.azilluziomesterei.hu^
 ||s2.bilmedie.se^
@@ -89570,6 +89581,7 @@
 ||sf14g.com^
 ||sf16-short-va.bytedapm.com^
 ||sf16-static.i18n-pglstatp.com^
+||sf16-telemetry-proxy-oci.tiktokcdn-us.com^
 ||sf19-scmcdn-va.ibytedtos.com^
 ||s.f2f.net^
 ||sf88trk.com^
@@ -93069,6 +93081,7 @@
 ||silkysoda.com^
 ||silkysquirrel.com^
 ||sillyscrew.com^
+||silo60.p7cloud.net^
 ||silo.sygnifi.com^
 ||silva-siho.com^
 ||silverbullet-external-ats.itunes.apple.com^
@@ -123288,6 +123301,7 @@
 ||track.congressodefelicidade.com.br^
 ||trackconsole.com^
 ||track.consumer.id^
+||track.contently.com^
 ||track.controlyours.com^
 ||track.copuz.com^
 ||track.coravin.co.uk^
@@ -128512,6 +128526,7 @@
 ||vbfydkyx3fum62yeonuq-pvshx7-f542053c4-clientnsv4-s.akamaihd.net^
 ||vbfydkyx3fuo22w5iy4a-pnaxhg-7633cadcc-clientnsv4-s.akamaihd.net^
 ||vbfydkyx3fuoo2w5q6iq-pq0o1n-8c8e8a6cb-clientnsv4-s.akamaihd.net^
+||vbfydkyxyniws2yufpfq-pjf2j7-de8bfc8e5-clientnsv4-s.akamaihd.net^
 ||vbiqz.schutz-shoes.com^
 ||vbjcj.afflictionclothing.com^
 ||vbjnd.postable.com^
@@ -129353,6 +129368,7 @@
 ||wa.ker-sun.com^
 ||wa.ker-sun.de^
 ||wa.ker-sun.se^
+||wake.tech^
 ||wake.tvn.pl^
 ||wa.lds.online^
 ||walkietalkiereport.teams.microsoft.com^
