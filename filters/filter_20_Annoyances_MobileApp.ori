@@ -66,6 +66,8 @@ rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepe
 !
 !
 !
+whizi.io##body > div[role="complementary"]:has(> a[href^="https://play.google.com/store/apps/details"])
+whizi.io##body > div[role="complementary"]:has(> a[href^="https://apps.apple.com/app/"])
 tracklock.gg##.ugg-tl-banner
 runtimewire.com##aside[data-testid="ios-promo-home_rail"]
 v.daum.net##div[data-cloud="daumapp_link_floating_banner"]
@@ -4633,6 +4635,8 @@ m.tokopedia.com#$#div[data-testid="divOverlay"] { display: none!important; }
 ! causes some issues: https://github.com/AdguardTeam/AdguardForMac/issues/550
 ~odaibako.net,~lineup.withgoogle.com,~vert.sh,~search.brave.com,~status.im,~lafenice.io,~kurer-sreda.ru,~chorki.com,~zattoo.com,~zaycev.net,~hitta.se,~mail.ru,~facebook.com,~instagram.com,~drive.google.com$$link[rel="manifest"]
 !
+speedtest.net###content-card-mobile_app_promo
+speedtest.net##div[data-testid="eot-results-card"] > button + div:has(> div > a[href="https://speedtest.net/test?launch_app_store=mobilePostTestAd"])
 westwing.co.uk,westwing.com.br,westwing.cz,westwing.de,westwing.es,westwing.fr,westwing.it,westwing.nl,westwing.sk##div[data-testid="page-layout"] > div.flex:has(> div.flex > a[href^="https://app.westwing."])
 omio.com#%#//scriptlet('set-cookie', 'w2a-modal-srp', 'true')
 newspicks.com###page-main-contents > div[class^="css-"] > div[role="dialog"]:has(> div[class^="css-"] > button.base-button[aria-label="閉じる"])
