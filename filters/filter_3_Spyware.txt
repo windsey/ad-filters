@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-08T01:51:22.676Z
+! Last modified: 2026-12-08T18:07:39.940Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,8 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||dm.slim01.jp^
+||t.fullres.net^
 ||stats.bingr.one^
 ||wstats.cyou^
 ||pv-track.pxtrkapp.com^
@@ -115531,6 +115533,7 @@
 ||stats.eddycode.dev^
 ||stats.edlinkremote.com^
 ||stats.elcrucerista.es^
+||stats.eliasruiz.com^
 ||stats.empor.fi^
 ||stats.epaulis.fr^
 ||stats.eprojekt.design^
@@ -122088,6 +122091,7 @@ dlsdk.appsflyer.com^
 ||barrelcider.com^
 ||bartcons.com^
 ||baseboosters.com^
+||basicmeet.com^
 ||basketballbelieve.com^
 ||baskettexture.com^
 ||bastingart.com^
@@ -122104,6 +122108,7 @@ dlsdk.appsflyer.com^
 ||beddingdownbaby.com^
 ||bedsberry.com^
 ||beelinecolor.com^
+||beepmess.com^
 ||beewhispering.com^
 ||beginnerpancake.com^
 ||begoniaflora.com^
@@ -122134,6 +122139,7 @@ dlsdk.appsflyer.com^
 ||bigworldfashion.com^
 ||bijouxbee.com^
 ||bikeexerciser.com^
+||bikeparade.net^
 ||bikepaws.com^
 ||bikesboard.com^
 ||bilingualgeek.com^
@@ -122515,6 +122521,7 @@ dlsdk.appsflyer.com^
 ||curveshore.com^
 ||curvycry.com^
 ||cushiondrum.com^
+||customizejackets.com^
 ||cutecalculator.com^
 ||cutechin.com^
 ||cutsmarter.net^
@@ -123093,6 +123100,7 @@ dlsdk.appsflyer.com^
 ||hospitablehall.com^
 ||hospitablehat.com^
 ||hostchutney.com^
+||hotelcloset.com^
 ||housewheels.com^
 ||howdoesthislook.com^
 ||howglam.com^
@@ -123231,6 +123239,7 @@ dlsdk.appsflyer.com^
 ||lamplow.com^
 ||landkarts.com^
 ||landlordspy.com^
+||landsizes.com^
 ||landsuites.com^
 ||landwestern.com^
 ||largebrass.com^

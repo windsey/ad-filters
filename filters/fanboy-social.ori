@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612080139
+! Version: 202612081801
 ! Title: Fanboy's Social Blocking List
-! Last modified: 08 Dec 2026 01:39 UTC
+! Last modified: 08 Dec 2026 18:01 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 182f48555b998bf55dd54ba2d4ea01c2d5d31edb
+! Commit: c7b9d496d0a69f42afebcdebdcb3036b693f79b9
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -11396,6 +11396,7 @@ inyminy.com##.menu-menu4_home-container
 theshovel.com.au##.menu-social-menu-container
 arabnews.com##.meta-area
 smashingmagazine.com##.meta-box--share
+washingtonexaminer.com##.meta-row
 cleaner.com##.meta__share
 thejournal.ie##.metadata-csp-comments-share-container
 cryptoreporter.info##.mh-share-buttons

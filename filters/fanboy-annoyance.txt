@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-08T01:51:09.133Z
+! Last modified: 2026-12-08T18:07:29.727Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -88,6 +88,7 @@
 ||cookieapi2.incomit.dk^
 ||cookiemanager.onm.de^
 ||cookies.innershed.co.uk^
+||cookies.lenus.io^
 ||cookiesregister.deltacommerce.com^
 ||crta.and.co.uk^
 ||d2eucw4fxv7nil.cloudfront.net^
