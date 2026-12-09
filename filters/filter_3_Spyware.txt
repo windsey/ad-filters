@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-08T18:07:39.940Z
+! Last modified: 2026-12-09T11:05:03.372Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -120805,7 +120805,8 @@ dlsdk.appsflyer.com^
 ||int.vaicore.xyz^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
-||beacon.logging.zozo.com^
+||classify-app-in.allawnos.com^
+||logging.zozo.com^
 ||model-api.learnings.ai^
 ||appmetrica.sovcombank.ru^
 ||pp3-sdkdata-v2.profilepassport.jp^
@@ -121395,6 +121396,7 @@ dlsdk.appsflyer.com^
 ||accscdn.m.taobao.com^
 ||apsrgeo.amap.com^
 ||esa-reg-eup.myoppo.com^
+||obus-conf-in.heytapmobile.com^
 ||obus-in.dc.heytapmobile.com^
 ||adx-in.ads.heytapmobile.com^
 ||dragate-in-dc.heytapmobile.com^
@@ -122824,6 +122826,7 @@ dlsdk.appsflyer.com^
 ||firsthoughtstudios.com^
 ||firstscreenshot.com^
 ||fishersfinds.com^
+||fishingheart.com^
 ||fishingrodsgalore.com^
 ||fishspies.com^
 ||fitgreatest.com^
@@ -123101,6 +123104,7 @@ dlsdk.appsflyer.com^
 ||hospitablehat.com^
 ||hostchutney.com^
 ||hotelcloset.com^
+||houseahoy.com^
 ||housewheels.com^
 ||howdoesthislook.com^
 ||howglam.com^
@@ -123123,6 +123127,7 @@ dlsdk.appsflyer.com^
 ||ideamornings.com^
 ||idlecollect.com^
 ||idsmodules.com^
+||iguanaowners.com^
 ||illinvention.com^
 ||illustriousoatmeal.com^
 ||imagebuffer.com^

@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-08T18:07:29.165Z
+! Last modified: 2026-12-09T11:04:52.513Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -1550,6 +1550,7 @@
 ||firsthoughtstudios.com^
 ||firstscreenshot.com^
 ||fishersfinds.com^
+||fishingheart.com^
 ||fishingrodsgalore.com^
 ||fishspies.com^
 ||fitgreatest.com^
@@ -1827,6 +1828,7 @@
 ||hospitablehat.com^
 ||hostchutney.com^
 ||hotelcloset.com^
+||houseahoy.com^
 ||housewheels.com^
 ||howdoesthislook.com^
 ||howglam.com^
@@ -1849,6 +1851,7 @@
 ||ideamornings.com^
 ||idlecollect.com^
 ||idsmodules.com^
+||iguanaowners.com^
 ||illinvention.com^
 ||illustriousoatmeal.com^
 ||imagebuffer.com^
@@ -3751,6 +3754,7 @@
 ||api.autopilothq.com^
 ||api.croct.io^
 ||api.june.so^
+||api.trackship.shipengine.com^
 ||api.wipmania.com^
 ||aplus.alibaba.com^
 ||app.optibase.io^
@@ -3870,6 +3874,7 @@
 ||cimage.adobe.com^
 ||ck.connatix.com^
 ||click.appinthestore.com^
+||click.linkadx.com^
 ||clicks.dealer.com^
 ||clicks.tyuwq.com^
 ||clicktracker.iscan.nl^
@@ -4558,6 +4563,7 @@
 ||secure-stats.pingdom.com^
 ||secure.merchantadvantage.com^
 ||seg.sharethis.com^
+||server.fuse.analytics-engine.com^
 ||session.bugsnag.kindle.amazon.dev^
 ||session.timecommerce.net^
 ||sessions.embeddables.com^

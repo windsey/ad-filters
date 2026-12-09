@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-08T18:07:30.786Z
+! Last modified: 2026-12-09T11:04:54.204Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -87,6 +87,7 @@
 ||startup.mobile.yandex.net^
 ||startup.mobile.webvisor.com^
 ||startup-mobile.ap.yandex-net.ru^
+||otidapi.com^
 ||advertising.amazon.dev^
 ||asttoxa.ru^
 ||inapps.af-sdk.com^
