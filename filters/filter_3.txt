@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-09T11:04:59.803Z
+! Last modified: 2026-12-10T02:53:46.778Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -2066,6 +2066,7 @@
 ||liftdna.com^
 ||ligatus.com^
 ||ligatus.de^
+||lighteatery.com^
 ||lightspeedcash.com^
 ||lightstep.medium.systems^
 ||lijit.com^
