@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-10T02:53:46.778Z
+! Last modified: 2026-12-10T22:27:41.605Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -1649,6 +1649,7 @@
 ||fastclick.com^
 ||fastclick.com.edgesuite.net^
 ||fastclick.net^
+||fastertrain.com^
 ||fastly-insights.com^
 ||faultycanvas.com^
 ||fave.co^

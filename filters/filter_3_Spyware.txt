@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-10T02:53:52.678Z
+! Last modified: 2026-12-10T22:27:46.516Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -114500,6 +114500,7 @@
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||leo-common.hepsiburada.com^
 ||u.gh-proxy.com^
 ||datahighway-web.fancode.com^
 ||observability.x5.ru^
@@ -122197,6 +122198,7 @@ dlsdk.appsflyer.com^
 ||boldbars.com^
 ||bonuscomplex.com^
 ||bookbeef.com^
+||bookbless.com^
 ||bookroadtest.com^
 ||boomboomcloud.com^
 ||boostbehavior.com^
@@ -122527,6 +122529,7 @@ dlsdk.appsflyer.com^
 ||customizejackets.com^
 ||cutecalculator.com^
 ||cutechin.com^
+||cutopals.com^
 ||cutsmarter.net^
 ||cyclinghere.com^
 ||cyclopsdial.com^
@@ -122783,6 +122786,7 @@ dlsdk.appsflyer.com^
 ||fastenfather.com^
 ||fasterfineart.com^
 ||fasterjson.com^
+||fastertrain.com^
 ||fastwebtrends.com^
 ||fatcoil.com^
 ||faucetfoot.com^
@@ -123541,6 +123545,7 @@ dlsdk.appsflyer.com^
 ||nostalgicneed.com^
 ||notcardboard.com^
 ||notifyglass.com^
+||notoneline.com^
 ||notrealcat.com^
 ||noundictionary.com^
 ||novaseekers.com^
@@ -123604,6 +123609,7 @@ dlsdk.appsflyer.com^
 ||originblocks.com^
 ||orionember.com^
 ||ourblogthing.com^
+||oursustainable.com^
 ||outdoorsoil.com^
 ||outdoorthingy.com^
 ||outerwords.com^
