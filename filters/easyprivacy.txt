@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-10T22:27:31.804Z
+! Last modified: 2026-12-11T14:54:15.696Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -851,6 +851,7 @@
 ||bestcoffeemachine.net^
 ||bestpriceonly.com^
 ||bestshoesboot.com^
+||bestspoil.com^
 ||bestsportsbra.com^
 ||betazebra.com^
 ||bewilderedbattle.com^
@@ -2181,6 +2182,7 @@
 ||monsterstocks.net^
 ||monthlyhat.com^
 ||mooncrustpizza.com^
+||moonfeeling.com^
 ||moorshoes.com^
 ||morefolks.com^
 ||morefriendly.com^
@@ -4429,6 +4431,7 @@
 ||pixel.anyclip.com^
 ||pixel.archipro.co.nz^
 ||pixel.blivenyc.com^
+||pixel.blokid.com^
 ||pixel.byspotify.com^
 ||pixel.condenastdigital.com^
 ||pixel.dashfi.dev^
@@ -4829,6 +4832,7 @@
 ||track.addevent.com^
 ||track.adzeb.com^
 ||track.aimroas.com^
+||track.aws.vaudit.com^
 ||track.bannedcelebs.com^
 ||track.bomiv.com^
 ||track.btdmp.com^

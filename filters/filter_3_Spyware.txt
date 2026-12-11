@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-10T22:27:46.516Z
+! Last modified: 2026-12-11T14:54:30.356Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -114500,6 +114500,8 @@
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||umami.reelix.ac^
+||analytics.cinecat.eu^
 ||leo-common.hepsiburada.com^
 ||u.gh-proxy.com^
 ||datahighway-web.fancode.com^
@@ -122128,6 +122130,7 @@ dlsdk.appsflyer.com^
 ||bestcoffeemachine.net^
 ||bestpriceonly.com^
 ||bestshoesboot.com^
+||bestspoil.com^
 ||bestsportsbra.com^
 ||betazebra.com^
 ||bewilderedbattle.com^
@@ -123458,6 +123461,7 @@ dlsdk.appsflyer.com^
 ||monsterstocks.net^
 ||monthlyhat.com^
 ||mooncrustpizza.com^
+||moonfeeling.com^
 ||moorshoes.com^
 ||morefolks.com^
 ||morefriendly.com^
