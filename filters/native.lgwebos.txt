@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-11T14:54:31.310Z
+! Last modified: 2026-12-12T09:26:01.319Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -236,6 +236,7 @@
 ||ke-rdx2-lgtvsdp-com.aws-prd.net^
 ||kg-ad-lgsmartad-com.aws-prd.net^
 ||kg-info-lgsmartad-com.aws-prd.net^
+||kg-rdx2-lgtvsdp-com.aws-prd.net^
 ||kh-ad-lgsmartad-com.aws-prd.net^
 ||kh-info-lgsmartad-com.aws-prd.net^
 ||kh-rdx2-lgtvsdp-com.aws-prd.net^

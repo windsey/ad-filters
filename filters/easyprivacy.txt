@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-11T14:54:15.696Z
+! Last modified: 2026-12-12T09:25:49.714Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -1364,6 +1364,7 @@
 ||dragonbats.com^
 ||dragontamer.net^
 ||drainpaste.com^
+||dramajib.com^
 ||dramaticdirection.com^
 ||dreamsdome.com^
 ||driedwheat.com^
@@ -1472,6 +1473,7 @@
 ||exhibitsneeze.com^
 ||exitblocked.com^
 ||expansioneggnog.com^
+||expertfang.com^
 ||exportdialog.com^
 ||extracover.net^
 ||extractobservation.com^
@@ -2364,6 +2366,7 @@
 ||panickypancake.com^
 ||panoramicplane.com^
 ||papamug.com^
+||paperjig.com^
 ||parallelbulb.com^
 ||parchedsofa.com^
 ||parentpicture.com^
@@ -2402,10 +2405,12 @@
 ||pigmentpaper.com^
 ||pinchsquirrel.com^
 ||pincourse.com^
+||pingiris.com^
 ||pingprove.com^
 ||pingsurvey.com^
 ||pinsearcher.com^
 ||pipadvance.com^
+||pipeopal.com^
 ||pipsgain.com^
 ||piquantgrove.com^
 ||piquantmeadow.com^
@@ -2429,7 +2434,9 @@
 ||playerscache.com^
 ||playfulriver.com^
 ||playwarren.com^
+||plazabots.com^
 ||pleasantpump.com^
+||plotbest.com^
 ||plotparent.com^
 ||plotrabbit.com^
 ||pluckypocket.com^
@@ -3573,6 +3580,7 @@
 ||adsagentclientafd-b7hqhjdrf3fpeqh2.b01.azurefd.net^
 ||adv-analytics-collector.videograph.ai^
 ||affiliate-api.raptive.com^
+||ai-sentiment.foundryco.app^
 ||aim-tag.hcn.health^
 ||alexandria.marfeelcdn.com^
 ||alib.nine.com.au^
@@ -4239,6 +4247,7 @@
 ||javascriptcounter.appspot.com^
 ||jill.fc.yahoo.com^
 ||jly24aw29n5m-a.akamaihd.net^
+||js.px-cloud.net^
 ||js.verisoul.ai^
 ||jtracking-gate.lulusoft.com^
 ||k.keyade.com^
@@ -6156,6 +6165,7 @@
 ||dp.shoprunner.com^
 ||dtag.breadfinancial.com^
 ||dumpster.cam4.com^
+||dwt.soundcloud.com^
 ||dynatrace.att.com^
 ||e.muckrack.com^
 ||e.quizlet.com^
