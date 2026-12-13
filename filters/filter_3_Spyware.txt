@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-12T09:26:00.544Z
+! Last modified: 2026-12-13T04:18:37.929Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,7 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||stats.crustat.com^
 ||events.easyterra.com^
 ||dm.slim01.jp^
 ||t.fullres.net^
@@ -122891,6 +122892,7 @@ dlsdk.appsflyer.com^
 ||foodczar.com^
 ||foodfunfestivals.com^
 ||footballmedal.com^
+||fopkit.com^
 ||forecasttiger.com^
 ||foretellfifth.com^
 ||forevergears.com^
@@ -123726,6 +123728,7 @@ dlsdk.appsflyer.com^
 ||pluxpdzouwubj.space^
 ||pocketfaucet.com^
 ||podname.com^
+||podstudioapp.com^
 ||poemprompt.com^
 ||poeticpackage.com^
 ||pointdigestion.com^
@@ -123805,6 +123808,7 @@ dlsdk.appsflyer.com^
 ||pulsatingmeadow.com^
 ||pumpedpancake.com^
 ||pumpedpurpose.com^
+||punabuse.com^
 ||puncherr.com^
 ||punyplant.com^
 ||puppetcorp.com^
@@ -123814,6 +123818,7 @@ dlsdk.appsflyer.com^
 ||pursuitwomen.com^
 ||q20jqurls0y7gk8.info^
 ||quadquality.com^
+||quantifygolf.com^
 ||quantumlagoon.com^
 ||quantumshine.com^
 ||queenjam.com^
@@ -123864,6 +123869,7 @@ dlsdk.appsflyer.com^
 ||reactwizard.com^
 ||readingguilt.com^
 ||readourminds.com^
+||readthisweb.com^
 ||readymoon.com^
 ||readysetcard.com^
 ||readysnails.com^
@@ -123988,6 +123994,7 @@ dlsdk.appsflyer.com^
 ||saffronrefuge.com^
 ||sagemosaicart.com^
 ||sagetrack.net^
+||saintlytones.com^
 ||saladbarrel.com^
 ||saladfuel.com^
 ||salmonfin.com^
