@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-13T21:20:42.898Z
+! Last modified: 2026-12-14T13:52:57.464Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -2987,6 +2987,7 @@
 ||spicyframes.com^
 ||spiffymachine.com^
 ||spirebaboon.com^
+||spiredevelop.com^
 ||spitefulriver.com^
 ||splicebook.com^
 ||spliceclub.com^
@@ -2995,6 +2996,7 @@
 ||spookysleet.com^
 ||spookystitch.com^
 ||spoonballoon.com^
+||spoonfulzine.com^
 ||spoonsilk.com^
 ||sportsclubstat.com^
 ||sportsnearby.com^
@@ -4661,6 +4663,7 @@
 ||stats.datahjaelp.net^
 ||stats.edicy.com^
 ||stats.esecured.net^
+||stats.ext.v35.us^
 ||stats.externulls.com^
 ||stats.flixhq.live^
 ||stats.fluorescent.co^
@@ -5057,6 +5060,7 @@
 ||websdk.appsflyer.com^
 ||websdk.appsflyersdk.com^
 ||webservices.websitepros.com^
+||webstats.ghostbuster.ai^
 ||webstats.thaindian.com^
 ||webtrack.chd01.com^
 ||webtracker.apicasystem.com^
@@ -43406,6 +43410,7 @@
 ||logs.kaya.delfi.ee^
 ||rac.ruutu.fi^
 ||stat.mtv3.fi^
+||stats.eprice.fi^
 ||stats.fonecta.fi^
 ||bravo.israelweather.co.il^
 ||cellstats.mako.co.il^
