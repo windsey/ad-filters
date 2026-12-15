@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-14T13:52:57.464Z
+! Last modified: 2026-12-15T13:51:43.816Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -51,7 +51,6 @@
 ||00px.net^
 ||18wosx.ru^
 ||1bliq.io^
-||1epc8o1tg9zz.com^
 ||26sgmin39.de^
 ||2cnt.net^
 ||2l6ddsmnm.de^
@@ -74,7 +73,6 @@
 ||admediasales.com^
 ||admetrics.events^
 ||adnext.co^
-||adnz.co^
 ||adrsbl.io^
 ||adrtx.net^
 ||adscore.com^
@@ -1878,6 +1876,7 @@
 ||indscout.com^
 ||infamousstream.com^
 ||infinityhedge.com^
+||infoanalysts.com^
 ||informalbook.com^
 ||infrafood.com^
 ||inkcarts.net^
@@ -1922,6 +1921,7 @@
 ||jewelryforest.com^
 ||jewelrysprings.com^
 ||jigsawlucky.com^
+||jobcompass.net^
 ||joblessdrum.com^
 ||jobmist.com^
 ||joshpaintings.com^
@@ -3370,6 +3370,7 @@
 ||vanlifehunt.com^
 ||vastmillions.com^
 ||vectorshirt.com^
+||veggiecrypt.com^
 ||velvetquasar.com^
 ||vengefulgrass.com^
 ||venomousvessel.com^
@@ -3452,6 +3453,7 @@
 ||wellbeingforce.com^
 ||wellgroomedapparel.com^
 ||wellgroomedhydrant.com^
+||wellscopy.com^
 ||westsideglobe.com^
 ||whimsicalcanyon.com^
 ||whimsicalgrove.com^
@@ -3465,6 +3467,7 @@
 ||whisperingcrib.com^
 ||whisperingsummit.com^
 ||whispermeeting.com^
+||wholecustomer.com^
 ||wholepagecache.com^
 ||whollycows.com^
 ||whoogled.com^
@@ -3496,6 +3499,7 @@
 ||wittyshack.com^
 ||wizardbuck.com^
 ||wizardstrategy.com^
+||wokenwords.com^
 ||wondermakings.com^
 ||woodstockcustom.com^
 ||woofweather.com^
@@ -4321,6 +4325,7 @@
 ||logs.spilgames.com^
 ||lucid.mjhassoc.com^
 ||ma.logsss.com^
+||maestro-ue1.tps.dv.tech^
 ||magento-recs-sdk.adobe.net^
 ||magic.prism.gg^
 ||martech.condenastdigital.com^
