@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-16T08:29:44.151Z
+! Last modified: 2026-12-16T20:59:55.249Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,7 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||agilesrv.com^
 ||service.wemass.com^
 ||adultbox.hu^
 ||ai-dog-coloring-pages.com^
@@ -547,7 +548,6 @@
 ||rsra-ph.cdn-fileserver.com^
 ||rsras-ph.cdn-fileserver.com^
 ||tg.meitu.com^
-||telemetrydeck.com^
 ||usrpubtrk.com^
 ||superboosty.com^
 ||dyn-rev.app^
@@ -114890,6 +114890,7 @@
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||realtime-signalr.roblox.com^
 ||analytics.funsites.app^
 ||nelo2-col.navercorp.com^
 ||analytics.morphe-patches.software^
@@ -124803,6 +124804,9 @@ dlsdk.appsflyer.com^
 ||int.vaicore.xyz^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
+||log.elementagames.com^
+||dp-collect.elementagames.com^
+||evt.red-conversion.com^
 ||classify-app-in.allawnos.com^
 ||logging.zozo.com^
 ||model-api.learnings.ai^
@@ -127293,6 +127297,7 @@ dlsdk.appsflyer.com^
 ||limepeal.com^
 ||limitowl.com^
 ||limotrolley.com^
+||linkmil.com^
 ||linksoutside.com^
 ||linkstable.com^
 ||littlegeese.com^

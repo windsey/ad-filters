@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612160814
+! Version: 202612162052
 ! Title: EasyPrivacy
-! Last modified: 16 Dec 2026 08:14 UTC
+! Last modified: 16 Dec 2026 20:52 UTC
 ! Expires: 4 days (update frequency)
-! Commit: dd060e6652ec9f38e4398ffeb880254cd2f478e7
+! Commit: bb41c8000f8702b8c81d2e4a57af3d595b88836f
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -2253,6 +2253,7 @@
 /shreddit/perfMetrics
 /sig/1?domain=
 /silveregg/js/cookie_lib.js
+/simple.gif?*&hostname=$image
 /simple_reach.js
 /simtracker.min.js
 /site24x7rum-min.js
@@ -3527,6 +3528,7 @@ _WebVitalsReporter_
 /tracking/email.php
 /trcksp.
 /us.list-manage.com^*?e=*&c2id=$image
+/us.list-manage.com^*?i=$image
 /use1-track.atlassian.com/*
 /wf/open?upn=$image
 /wizrocketmail.net/r?$image
@@ -3643,6 +3645,7 @@ omni.soundestlink.com$image
 ||btloader.com^
 ||bx-cloud.com^
 ||bxtag.com^
+||bydata.com^
 ||bydst.com^
 ||bytes.media^
 ||c-stat.eu^
@@ -6484,6 +6487,7 @@ omni.soundestlink.com$image
 ||verticalscope.com^$third-party
 ||verticalsearchworks.com^$third-party
 ||vertster.com^$third-party
+||vettafi.com^$third-party
 ||video.oms.eu^$third-party
 ||videoamp.com^$third-party
 ||videos.oms.eu^$third-party
@@ -8211,6 +8215,7 @@ omni.soundestlink.com$image
 ||limepeal.com^
 ||limitowl.com^
 ||limotrolley.com^
+||linkmil.com^
 ||linksoutside.com^
 ||linkstable.com^
 ||littlegeese.com^
@@ -11536,7 +11541,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.stamped.io/cdn/images/pixel.png
 ||cdn.statically.io/gh/opcdn/analytics/main/script.js
 ||cdn.super.com/remote-event-registry.json
-||cdn.tds.bid/bid.js
 ||cdn.tolt.io/tolt.js
 ||cdn.usefathom.com^
 ||cdn.visits.dqapis.com^
@@ -13107,6 +13111,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||px.marchex.io^
 ||px.mountain.com^
 ||px.owneriq.net^
+||px.tds.bid^
 ||pxchk.net/b/s
 ||pylon.micstatic.com^
 ||qcloud.com/report.go?
@@ -14685,6 +14690,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||xnewsletter.de/count/counter.php?
 ||zs.dhl.de^
 ! Arabic
+||checkout.tabby.ai/dp-event-collector/
 ||shofonline.org/javashofnet/ti.js
 ||stat.kwikmotion.com^
 ||wsimg.com/signals/$script,third-party
@@ -16760,6 +16766,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||hqq.tv/cdn-cgi/trace
 ||html5games.com/event/
 ||htrace.wetvinfo.com^
+||hub2.eldorado.gg^
 ||hubspot.com/api/usage-logging/
 ||huggingface.co/js/script.js
 ||hulkshare.com/ajax/tracker.php
@@ -17455,6 +17462,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||rta2.metro.co.uk^
 ||rta2.newzit.com^
 ||rtds.progressive.com^
+||rudtrack.theepochtimes.com^
 ||rum.api.intuit.com^
 ||rum.battle.net^
 ||rum.cdnpure.com^
@@ -17716,6 +17724,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stubhub.com/a/icph
 ||stytch.com/sdk/v1/events
 ||suaurl.com/adblock/js/smarttag.js
+||subsapi.epoch.cloud/db/senddata
 ||substrate.office.com/search/api/v1/events
 ||sudokupad.app/api/event
 ||sumsub.com/api/tunnel/
@@ -55564,6 +55573,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||2m.ma/tracking/
 ||khamsat.com/ajax/account_stats?
 ||mosoah.com/analytics.js
+||razi.sa/_app/e/api/s/track
 ||stats.panet.com^
 ||strema.top/ping/?
 ||tags.aljazeera.net^

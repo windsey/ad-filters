@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-16T08:29:51.495Z
+! Last modified: 2026-12-16T21:00:01.609Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -120124,7 +120124,6 @@
 ||t13.venturebeat.com^
 ||t1.edm.greencrossvets.com.au^
 ||t-1.eu-1.quentn.com^
-||t1.gstatic.com^
 ||t.1percentclub.co^
 ||t1.tacdn.com^
 ||t1.wodboard.com^
@@ -120137,7 +120136,6 @@
 ||t.2600.network^
 ||t2bcn9trk.com^
 ||t2eui.thomson.co.uk^
-||t2.gstatic.com^
 ||t2.hulu.com^
 ||t2.huluim.com^
 ||t2kj8trk.com^

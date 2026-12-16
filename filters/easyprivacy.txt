@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-16T08:29:27.048Z
+! Last modified: 2026-12-16T20:59:40.346Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -131,6 +131,7 @@
 ||btloader.com^
 ||bx-cloud.com^
 ||bxtag.com^
+||bydata.com^
 ||bydst.com^
 ||bytes.media^
 ||c-stat.eu^
@@ -2018,6 +2019,7 @@
 ||limepeal.com^
 ||limitowl.com^
 ||limotrolley.com^
+||linkmil.com^
 ||linksoutside.com^
 ||linkstable.com^
 ||littlegeese.com^
@@ -4435,7 +4437,6 @@
 ||pagesocket.glam.com^
 ||panorama.wixapps.net^
 ||parallax.askmediagroup.com^
-||pbjs-stream.bydata.com^
 ||pegasus.unifygroup.com^
 ||perf-events.cloud.unity3d.com^
 ||perf.hsforms.com^
@@ -4535,6 +4536,7 @@
 ||px.marchex.io^
 ||px.mountain.com^
 ||px.owneriq.net^
+||px.tds.bid^
 ||pylon.micstatic.com^
 ||qubitanalytics.appspot.com^
 ||query1.petametrics.com^
@@ -4817,7 +4819,6 @@
 ||target.mixi.media^
 ||td.doubleclick.net^
 ||telemetrics.klaviyo.com^
-||telemetry.bydata.com^
 ||telemetry.goodlifefitness.com^
 ||telemetry.phenixrts.com^
 ||telemetry.reembed.com^
@@ -6310,6 +6311,7 @@
 ||hlogger.heraldcorp.com^
 ||hn-ping*.hashnode.com^
 ||htrace.wetvinfo.com^
+||hub2.eldorado.gg^
 ||i.pokernews.com^
 ||iam-rum-intake.datadoghq.com^
 ||iguazu.doordash.com^
@@ -6562,6 +6564,7 @@
 ||rta2.metro.co.uk^
 ||rta2.newzit.com^
 ||rtds.progressive.com^
+||rudtrack.theepochtimes.com^
 ||rum.api.intuit.com^
 ||rum.battle.net^
 ||rum.cdnpure.com^
