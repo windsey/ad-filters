@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-17T12:51:37.348Z
+! Last modified: 2026-12-17T21:59:14.636Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -1596,6 +1596,7 @@
 ||evencoating.com^
 ||eventexistence.com^
 ||events-eu.freshsuccess.com^
+||events-temp.artlist.io^
 ||events-us.freshsuccess.com^
 ||events.hotjar.io^
 ||everestads.net^
@@ -3345,6 +3346,7 @@
 ||tumbleicicle.com^
 ||turboadv.com^
 ||turn.com^
+||tvscipixel.com^
 ||twelvedawn.com^
 ||twisty.net^
 ||twittad.com^
