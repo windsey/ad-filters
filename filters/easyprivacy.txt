@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-17T05:40:03.176Z
+! Last modified: 2026-12-17T12:51:27.974Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -3697,6 +3697,7 @@
 ||analytics.groupe-seb.com^
 ||analytics.growthphysics.com^
 ||analytics.gtflixtv.com^
+||analytics.iatitools.com^
 ||analytics.iraiser.eu^
 ||analytics.jazel.net^
 ||analytics.jst.ai^
@@ -4211,6 +4212,7 @@
 ||geotags.refinery89.com^
 ||gi-client-tracking.goodgamestudios.com^
 ||globale-analytics-sdk.global-e.com^
+||gmn.gloo.com^
 ||go.activengage.com^
 ||gollum.monotote.com^
 ||green-griffin-860.appspot.com^

@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-17T05:40:04.859Z
+! Last modified: 2026-12-17T12:51:29.924Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -87,6 +87,8 @@
 ||startup.mobile.yandex.net^
 ||startup.mobile.webvisor.com^
 ||startup-mobile.ap.yandex-net.ru^
+||meta.rtb.hurelax.com^
+||api.haobird.site^
 ||promo.psvgamestudio.com^
 ||otidapi.com^
 ||advertising.amazon.dev^

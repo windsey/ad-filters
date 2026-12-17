@@ -574,6 +574,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||rtbtrackie.com^
 ||agilesrv.com^
 ||service.wemass.com^
 ||adultbox.hu^
@@ -118637,6 +118638,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||tivan.video.yahoo.com^
 ||realtime-signalr.roblox.com^
 ||analytics.funsites.app^
 ||nelo2-col.navercorp.com^
@@ -534403,6 +534405,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 !+ NOT_OPTIMIZED
 /.well-known/private-click-measurement
 !
+/wp-content/pa-t.js^
 /.bunny-shield/bd/bunnyprint.js^
 /fdn/bootstrap/|$script
 /wp-json/mc-jtt/v1/o|
@@ -535265,6 +535268,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||api.seel.com/gateway/frontend/api/push-event|
 getmatch.ru#%#//scriptlet('set-local-storage-item', 'ca_landing_anon_id', '$remove$')
 ||getmatch.ru/api/analytics/
 ||static.cdn-cian.ru/frontend/frontend-sdk/analytics/ca.v*.js
@@ -545163,6 +545167,8 @@ d4?appid*type*
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://x.com/etsujiro/status/2133302847160897602
+@@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~third-party
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249780
 @@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249720

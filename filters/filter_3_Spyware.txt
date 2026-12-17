@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-17T05:40:14.156Z
+! Last modified: 2026-12-17T12:51:42.254Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,7 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||rtbtrackie.com^
 ||agilesrv.com^
 ||service.wemass.com^
 ||adultbox.hu^
@@ -114890,6 +114891,7 @@
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||tivan.video.yahoo.com^
 ||realtime-signalr.roblox.com^
 ||analytics.funsites.app^
 ||nelo2-col.navercorp.com^
