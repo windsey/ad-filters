@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-16T20:59:39.273Z
+! Last modified: 2026-12-17T05:40:02.383Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -16,6 +16,9 @@
 ||51tongji.trafficmanager.net^
 ||cnzz.trafficmanager.net^
 ||hash.trafficmanager.net^
+||overnight22.com^
+||cwi7dgpfj.com^
+||vcbqs4tmw.com^
 ||xunlaot.com^
 ||fznmt5c71b.com^
 ||uzsp2p4ca8.com^
