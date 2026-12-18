@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-18T05:05:33.657Z
+! Last modified: 2026-12-18T12:31:26.362Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -87,6 +87,15 @@
 ||startup.mobile.yandex.net^
 ||startup.mobile.webvisor.com^
 ||startup-mobile.ap.yandex-net.ru^
+||ontontors.com^
+||pavirobe.run^
+||nvskydaro.run^
+||sober.hely.tech^
+||api.fanzz.tech^
+||nuyila-nvp.maraz.tech^
+||manartrol.online^
+||res.xmoky.tech^
+||bridge.beteen.tech^
 ||meta.rtb.hurelax.com^
 ||api.haobird.site^
 ||promo.psvgamestudio.com^
