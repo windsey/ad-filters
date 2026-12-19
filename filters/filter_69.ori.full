@@ -1,9 +1,9 @@
 !
 ! Title: ShadowWhisperer Tracking List
 ! Description: Blocks domains related to analytics, diagnostics, metrics, location, and public IP detection.
-! Version: 1.0.5.80
+! Version: 1.0.5.82
 ! Homepage: https://github.com/ShadowWhisperer/BlockLists
-! Last modified: 2026-12-16T22:09:02.369Z
+! Last modified: 2026-12-18T17:08:46.898Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -14,8 +14,8 @@
 #
 #    File: Tracking
 #    Info: Analytics, Diagnostics, Metrics, Public IP, Location
-# Domains: 134,837
-# Updated: 12/16/2026  15:51 (3:51 PM CST)
+# Domains: 134,840
+# Updated: 12/18/2026  10:35 (10:35 AM CST)
 #
 #     RAW: https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking
 #     Git: https://github.com/ShadowWhisperer/BlockLists.git
@@ -89637,6 +89637,7 @@
 ||s.eurocent.pl^
 ||seva.sevasatkar.com^
 ||seven.com^
+||sevenlytics.com^
 ||sever.clodoaldopinho.com.br^
 ||sever.shilpomoy.com^
 ||severspate.jhonizini.com.br^
@@ -124813,6 +124814,7 @@
 ||tracking.psychicoz.com^
 ||tracking.puglia.network^
 ||tracking.pulsehealth.tech^
+||tracking.punt.com^
 ||tracking.puredigitalmarketing.com^
 ||trackingq.de^
 ||tracking.rabbits.world^
@@ -131113,6 +131115,7 @@
 ||wowpromo24.com^
 ||wowpromo.pl^
 ||wow.realthread.com^
+||wowtraffic.pl^
 ||wowtrendy.pl^
 ||wowxmedia.com^
 ||wowzi.co^

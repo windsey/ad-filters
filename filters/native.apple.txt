@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-18T12:31:42.217Z
+! Last modified: 2026-12-19T04:57:32.996Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -90,7 +90,6 @@
 ||cdn-xp-ingest.edge.apple^
 ||partiality.itunes.apple.com.edgekey.net^
 ||experiments.apple.com.edgekey.net^
-||iadsdk.apple.com.edgekey.net^
 ||xp.apple.com.edgekey.net^
 ||cstat.apple.com.edgesuite.net^
 ||searchads.apple.com.edgesuite.net^
