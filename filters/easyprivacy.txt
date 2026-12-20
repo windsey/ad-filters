@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-20T04:46:38.441Z
+! Last modified: 2026-12-20T11:58:59.839Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -5993,6 +5993,7 @@
 ||analytics-proxy.springboard.com^
 ||analytics-server.arras.cx^
 ||analytics-tracking.meetup.com^
+||analytics-v2.eip.telegraph.co.uk^
 ||analytics-wcms.joins.net^
 ||analytics-zone-1.api.leadfamly.com^
 ||analytics.3c5.com^
