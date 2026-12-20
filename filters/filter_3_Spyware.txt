@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-20T11:59:15.108Z
+! Last modified: 2026-12-20T17:13:26.151Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,7 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||centinelanalytica.com^
 ||rtbtrackie.com^
 ||agilesrv.com^
 ||service.wemass.com^
@@ -126510,6 +126511,7 @@ dlsdk.appsflyer.com^
 ||crowdedmass.com^
 ||cruisetourist.com^
 ||crunchcontrol.com^
+||cryptcal.com^
 ||crypticgenius.com^
 ||crystalboulevard.com^
 ||crystaldewfarm.com^
@@ -126652,6 +126654,7 @@ dlsdk.appsflyer.com^
 ||dq95d35.com^
 ||dragcal.com^
 ||dragonbats.com^
+||dragonlace.net^
 ||dragontamer.net^
 ||drainpaste.com^
 ||dramajib.com^
