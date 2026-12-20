@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-19T21:11:09.632Z
+! Last modified: 2026-12-20T04:46:49.865Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -88,6 +88,7 @@
 ||ad.mi.com^
 ||ads.mi.com^
 ||e.mi.com^
+||nr.mi.com^
 ||pandora.mi.com^
 ||resolver.gslb.mi-idc.com^
 ||api.bbs.miui.com^
