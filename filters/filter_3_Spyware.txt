@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-21T05:20:16.477Z
+! Last modified: 2026-12-21T14:56:44.879Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -115544,6 +115544,7 @@
 ||e.getbageled.tech^
 ||e.getsteerco.com^
 ||e.gettankly.app^
+||e.higgsfield.ai^
 ||e.homeenergyatlas.com^
 ||e.houses-for-sale.co.il^
 ||e.incomestories.org^
@@ -123076,6 +123077,7 @@ prd.api.bleacherreport.com^
 ||collector.megaxh.com^
 ||collector.pi.spectrum.net^
 ||collector.prod.expedia.com^
+||collector.pulse-internal-pre.schibsted.io^
 ||collector.retailcrm.pro^
 ||collector.rn.de^
 ||collector.roistat.com^
@@ -123190,6 +123192,7 @@ prd.api.bleacherreport.com^
 ||data-collector.wefi.com^
 ||data.mob.com^
 ||datacollect*.abtasty.com^
+||dc.schibsted.io^
 ||dcs.maxthon.com^
 ||dct.mango-office.ru^
 ||dd6zx4ibq538k.cloudfront.net^

@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-21T05:20:05.348Z
+! Last modified: 2026-12-21T14:56:30.277Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -6666,6 +6666,7 @@
 ||stats.justpaste.it^
 ||stats.lrb.co.uk^
 ||stats.mempool.space^
+||stats.myibtimes.com^
 ||stats.newsweek.com^
 ||stats.qwant.com^
 ||stats.sandberg.world^
