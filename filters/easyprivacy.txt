@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-22T00:24:38.135Z
+! Last modified: 2026-12-22T13:52:20.332Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -812,6 +812,7 @@
 ||bandborder.com^
 ||bandboxprints.com^
 ||bannerave.com^
+||banyanweb.com^
 ||barbarousbase.com^
 ||barbershirts.com^
 ||barcodetool.com^
@@ -904,6 +905,7 @@
 ||blitzcampaigns.com^
 ||blockdial.com^
 ||bloomsend.com^
+||bloomsfair.com^
 ||bluebellbooks.com^
 ||bluebirdteam.com^
 ||bluecollarmuse.com^
@@ -1155,6 +1157,7 @@
 ||comfortablecheese.com^
 ||commitlogs.com^
 ||commswap.com^
+||commzen.com^
 ||comparereaction.com^
 ||compilework.com^
 ||condemnedcomb.com^
@@ -1421,6 +1424,7 @@
 ||echoturkey.com^
 ||economysoil.com^
 ||edshowpigs.com^
+||educationbyte.com^
 ||educationcar.com^
 ||effervescentcoral.com^
 ||effervescentvista.com^
@@ -6058,6 +6062,7 @@
 ||analytics.ticketmaster.
 ||analytics.tomato.gg^
 ||analytics.tradedoubler.com^
+||analytics.twitter.com^
 ||analytics.vedantu.com^
 ||analytics.vgtimes.com^
 ||analytics.vinovo.si^
@@ -6443,6 +6448,7 @@
 ||metrics.syf.com^
 ||metrics.ted.com^
 ||metrics.th.gl^
+||metrics.tresorit.com^
 ||metrics.vinted.lt^
 ||metricsishare.rediff.com^
 ||mi.grubhub.com^

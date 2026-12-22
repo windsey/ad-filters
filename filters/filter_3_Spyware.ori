@@ -520,6 +520,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! The list of bug-tracker services(Sentry, etc.)
 ! Add as commented rules. Will be used in additional list and/or strict DNS
+! ||watson.telemetry.microsoft.com^
 ! ||events.app-performance.music.amazon.dev^
 ! ||cdn.pubnub.com^
 ! ||data.debugbear.com^
@@ -574,9 +575,9 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||tracker-ec-force.com^
 ||g4blin.ru^
 ||rmetrics.ru^
-||centinelanalytica.com^
 ||tryvisitor.com^$third-party
 ||rtbtrackie.com^
 ||agilesrv.com^
@@ -118642,6 +118643,11 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||snap.licdn.com^
+||px.srvcs.tumblr.com^
+||ter-jrnl-na.vidaahub.com^
+||tracking-vss.vidaahub.com^
+||sqm.telemetry.microsoft.com^
 ||tivan.video.yahoo.com^
 ||realtime-signalr.roblox.com^
 ||analytics.funsites.app^
@@ -535276,6 +535282,9 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||incogni.com/fpomup/
+||wikily.gg/*/api/event
+||hisarhospital.com/fdyr/
 ||analytics.twitter.com/measurement/personalization_id_sync
 ||kurocore.com/analytics.js
 ||tenbizt.com/w3v?
@@ -550452,6 +550461,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||bandborder.com^
 ||bandboxprints.com^
 ||bannerave.com^
+||banyanweb.com^
 ||barbarousbase.com^
 ||barbershirts.com^
 ||barcodetool.com^
@@ -550544,6 +550554,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||blitzcampaigns.com^
 ||blockdial.com^
 ||bloomsend.com^
+||bloomsfair.com^
 ||bluebellbooks.com^
 ||bluebirdteam.com^
 ||bluecollarmuse.com^
@@ -550795,6 +550806,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||comfortablecheese.com^
 ||commitlogs.com^
 ||commswap.com^
+||commzen.com^
 ||comparereaction.com^
 ||compilework.com^
 ||condemnedcomb.com^
@@ -551061,6 +551073,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||echoturkey.com^
 ||economysoil.com^
 ||edshowpigs.com^
+||educationbyte.com^
 ||educationcar.com^
 ||effervescentcoral.com^
 ||effervescentvista.com^

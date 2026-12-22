@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-22T00:24:53.317Z
+! Last modified: 2026-12-22T13:52:31.276Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,9 +10,9 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||tracker-ec-force.com^
 ||g4blin.ru^
 ||rmetrics.ru^
-||centinelanalytica.com^
 ||rtbtrackie.com^
 ||agilesrv.com^
 ||service.wemass.com^
@@ -114894,6 +114894,11 @@
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||snap.licdn.com^
+||px.srvcs.tumblr.com^
+||ter-jrnl-na.vidaahub.com^
+||tracking-vss.vidaahub.com^
+||sqm.telemetry.microsoft.com^
 ||tivan.video.yahoo.com^
 ||realtime-signalr.roblox.com^
 ||analytics.funsites.app^
@@ -126099,6 +126104,7 @@ dlsdk.appsflyer.com^
 ||bandborder.com^
 ||bandboxprints.com^
 ||bannerave.com^
+||banyanweb.com^
 ||barbarousbase.com^
 ||barbershirts.com^
 ||barcodetool.com^
@@ -126191,6 +126197,7 @@ dlsdk.appsflyer.com^
 ||blitzcampaigns.com^
 ||blockdial.com^
 ||bloomsend.com^
+||bloomsfair.com^
 ||bluebellbooks.com^
 ||bluebirdteam.com^
 ||bluecollarmuse.com^
@@ -126442,6 +126449,7 @@ dlsdk.appsflyer.com^
 ||comfortablecheese.com^
 ||commitlogs.com^
 ||commswap.com^
+||commzen.com^
 ||comparereaction.com^
 ||compilework.com^
 ||condemnedcomb.com^
@@ -126708,6 +126716,7 @@ dlsdk.appsflyer.com^
 ||echoturkey.com^
 ||economysoil.com^
 ||edshowpigs.com^
+||educationbyte.com^
 ||educationcar.com^
 ||effervescentcoral.com^
 ||effervescentvista.com^
