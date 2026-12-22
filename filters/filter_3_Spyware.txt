@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-21T14:56:44.879Z
+! Last modified: 2026-12-22T00:24:53.317Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,8 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||g4blin.ru^
+||rmetrics.ru^
 ||centinelanalytica.com^
 ||rtbtrackie.com^
 ||agilesrv.com^
@@ -126206,6 +126208,7 @@ dlsdk.appsflyer.com^
 ||boatsbuilding.com^
 ||boatssolar.com^
 ||boatsvest.com^
+||bogusreality.com^
 ||boiledegglabs.com^
 ||boilingbeetle.com^
 ||boilingcredit.com^
@@ -126217,6 +126220,7 @@ dlsdk.appsflyer.com^
 ||bookroadtest.com^
 ||boomboomcloud.com^
 ||boostbehavior.com^
+||boosterfunnel.com^
 ||boredcrown.com^
 ||borefee.com^
 ||boringberry.com^
@@ -126331,6 +126335,7 @@ dlsdk.appsflyer.com^
 ||cattlecommittee.com^
 ||cauldronfest.com^
 ||causecherry.com^
+||causeguru.com^
 ||cautiouscherries.com^
 ||cautiouscrate.com^
 ||cautiouscredit.com^
@@ -126633,6 +126638,7 @@ dlsdk.appsflyer.com^
 ||discopond.com^
 ||discreetfield.com^
 ||discreetquarter.com^
+||discusfishinfo.com^
 ||dispeldesign.com^
 ||distantflame.com^
 ||distilltable.com^
@@ -126770,6 +126776,7 @@ dlsdk.appsflyer.com^
 ||excitingtub.com^
 ||executeknowledge.com^
 ||exhibitsneeze.com^
+||existholistic.com^
 ||exitblocked.com^
 ||expansioneggnog.com^
 ||expertfang.com^
@@ -126846,6 +126853,7 @@ dlsdk.appsflyer.com^
 ||finalleague.com^
 ||finaloptics.com^
 ||financefear.com^
+||financepunch.com^
 ||findcalculator.com^
 ||findpenny.com^
 ||findyourdelight.com^
@@ -126863,6 +126871,7 @@ dlsdk.appsflyer.com^
 ||fitnessmapper.com^
 ||fitnesssponsor.com^
 ||fitwithalpine.com^
+||fivebits.net^
 ||fiveplusthree.com^
 ||fivesidedsquare.com^
 ||fixedfold.com^

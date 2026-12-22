@@ -3524,7 +3524,7 @@ radio.fr##a[data-testid^="broadcast-appstore-"]
 m.hurriyet.com.tr##a[href="https://link-to.app/egazete-banner"] > img
 mobi.yahoo.com###header-2-GoldenGate-Proxy
 uteka.ru##.app-qr-code-popover
-uteka.ru,investing.com,xo.gr##.mobile-apps
+anywayanyday.com,uteka.ru,investing.com,xo.gr##.mobile-apps
 vprok.ru#$#.fo-mobile-app-popup { display: none!important; }
 diariosanrafael.com.ar##.toppersecond
 mashina.kg##.download-app-plashka
@@ -4666,6 +4666,7 @@ m.tokopedia.com#$#div[data-testid="divOverlay"] { display: none!important; }
 ! causes some issues: https://github.com/AdguardTeam/AdguardForMac/issues/550
 ~odaibako.net,~lineup.withgoogle.com,~vert.sh,~search.brave.com,~status.im,~lafenice.io,~kurer-sreda.ru,~chorki.com,~zattoo.com,~zaycev.net,~hitta.se,~mail.ru,~facebook.com,~instagram.com,~drive.google.com$$link[rel="manifest"]
 !
+kamigame.jp##.store-dl-navigation--header
 thejakartapost.com##.smart-banner-wrapper
 tver.jp##a[class^="AppBanner_link__"]
 geogebra.org##main > div[class]:has(> a[href="https://play.google.com/store/apps/details?id=org.geogebra.math.solver"])
