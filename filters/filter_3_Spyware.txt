@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-22T13:52:31.276Z
+! Last modified: 2026-12-22T22:57:39.540Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -67,7 +67,6 @@
 ||nmgassets.com^
 ||bids.ws^
 ||pv-track.venatus.com^
-||cdn.diginetica.net^
 ||clerk-telemetry.com^
 ||ghtinc.com^
 ||download.gameanalytics.com^
@@ -114894,6 +114893,7 @@
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||matomo.5element.by^
 ||snap.licdn.com^
 ||px.srvcs.tumblr.com^
 ||ter-jrnl-na.vidaahub.com^
@@ -126069,9 +126069,12 @@ dlsdk.appsflyer.com^
 ||attractionbanana.com^
 ||attractivecap.com^
 ||audioarctic.com^
+||autoanew.com^
 ||autoappearancetraining.com^
+||autoeffort.com^
 ||automaticside.com^
 ||automaticturkey.com^
+||autoowns.com^
 ||availablerest.com^
 ||avalonalbum.com^
 ||averageactivity.com^
@@ -126885,6 +126888,7 @@ dlsdk.appsflyer.com^
 ||fivesidedsquare.com^
 ||fixedfold.com^
 ||fjordsand.com^
+||flagsflyforever.com^
 ||flakyfeast.com^
 ||flameuncle.com^
 ||flashtexting.com^

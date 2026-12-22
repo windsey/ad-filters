@@ -3876,6 +3876,8 @@ adguard.info,adguard.com,adguard.app#$#.hello_from_adguard_advanced_protection_i
 !
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250138
+@@||mashable.com/images/mashable-$domain=mashable.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/240363
 @@||cdn.staticfile.org^$domain=aoi.hugemaker.com.cn
 @@||cdn.bootcdn.net/ajax/libs/$domain=aoi.hugemaker.com.cn
@@ -5485,6 +5487,9 @@ newduba.cn###jq_youxi
 ||78lrsb2ldo.com^
 ||dofmamonyj.icu^
 ||k086c240xe.com^
+||xvu7964gzo.com^
+||o4sfphas9l.com^
+||t3ibsq49vk.com^
 ||rxdvrdd7t.com^
 ||monument33.com^
 ||aop0xe8jy.com^
