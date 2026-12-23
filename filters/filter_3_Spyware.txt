@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-23T05:50:44.124Z
+! Last modified: 2026-12-23T13:35:53.533Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -114893,6 +114893,7 @@
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||rt.hwupgrade.it^
 ||matomo.5element.by^
 ||snap.licdn.com^
 ||px.srvcs.tumblr.com^
@@ -126791,6 +126792,7 @@ dlsdk.appsflyer.com^
 ||executeknowledge.com^
 ||exhibitsneeze.com^
 ||existholistic.com^
+||existingwell.com^
 ||exitblocked.com^
 ||expansioneggnog.com^
 ||expertfang.com^
@@ -126800,6 +126802,7 @@ dlsdk.appsflyer.com^
 ||extraliner.com^
 ||extralocker.com^
 ||extramonies.com^
+||extrataco.com^
 ||exuberantedge.com^
 ||fabcharting.com^
 ||fabledglory.com^

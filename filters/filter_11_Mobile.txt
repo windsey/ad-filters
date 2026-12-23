@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-23T05:50:34.913Z
+! Last modified: 2026-12-23T13:35:40.542Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -87,6 +87,7 @@
 ||startup.mobile.yandex.net^
 ||startup.mobile.webvisor.com^
 ||startup-mobile.ap.yandex-net.ru^
+||ads-sams.roocdn.com^
 ||ontontors.com^
 ||pavirobe.run^
 ||nvskydaro.run^
