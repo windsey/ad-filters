@@ -1334,6 +1334,10 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 !
 ! NOTE: Specific rules
 !
+opendata.vip###mpFootAd
+opendata.vip##.mpAd
+opendata.vip##.mpSlot
+opendata.vip##.mpSlim
 ifeng.com##div[class^="index_box_r_"] > div.clearfix > div[class^="index_center_box_"]:has(> div[class^="index_title_box_"] > a[href^="https://shop41119535.m.youzan.com/"])
 x6g.com##ul[role="tabpanel"] > li:has(> a[rel~="sponsored"])
 setn.com#%#//scriptlet('remove-node-text', 'script', 'GoogleADExecute')
@@ -5487,6 +5491,8 @@ newduba.cn###jq_youxi
 ||gfjfgl3cc6.com^
 ||occ4gaa8on.com^
 ||bs2c383zj3.com^
+||u1x6vx7psj.com^
+||4h9jxsx97z.com^
 ||t763tnrfrj.com^
 ||likfyuha1h.com^
 ||interesting29.com^
