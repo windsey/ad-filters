@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612240539
+! Version: 202612241332
 ! Title: EasyPrivacy
-! Last modified: 24 Dec 2026 05:39 UTC
+! Last modified: 24 Dec 2026 13:32 UTC
 ! Expires: 4 days (update frequency)
-! Commit: d9ebdc1ef6b679cce5a90139ea6a057ce4afdd5a
+! Commit: 950f631328d0b4b7879418ed1a7259fd081e3306
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -8340,6 +8340,7 @@ omni.soundestlink.com$image
 ||manateemotors.com^
 ||mangamad.com^
 ||manilazoo.com^
+||mansempire.com^
 ||manydiamonds.com^
 ||manyfishes.com^
 ||mapbasin.com^
@@ -8500,6 +8501,7 @@ omni.soundestlink.com$image
 ||newscompiler.com^
 ||newsuccesssecret.com^
 ||newsvehicles.com^
+||nextfemale.com^
 ||nextsmarty.com^
 ||nexttopchef.com^
 ||nicefollows.com^
@@ -8722,6 +8724,7 @@ omni.soundestlink.com$image
 ||popmixradio.com^
 ||popplantation.com^
 ||porksoda.com^
+||poshtubs.com^
 ||possibleboats.com^
 ||possiblepencil.com^
 ||potatoinvention.com^
@@ -9168,6 +9171,7 @@ omni.soundestlink.com$image
 ||smoggysongs.com^
 ||smoggystation.com^
 ||smoketester.com^
+||snackmittens.com^
 ||snacksalive.com^
 ||snacktoken.com^
 ||snakenecklace.com^
