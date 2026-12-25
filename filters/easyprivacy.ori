@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612242234
+! Version: 202612250531
 ! Title: EasyPrivacy
-! Last modified: 24 Dec 2026 22:34 UTC
+! Last modified: 25 Dec 2026 05:31 UTC
 ! Expires: 4 days (update frequency)
-! Commit: a09056ebb92e05191fa81b33c2baefeb46fa5a8e
+! Commit: a30e2a48d03dcd98b76f12c5416757a5d6db35c6
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7890,11 +7890,13 @@ omni.soundestlink.com$image
 ||fuelfever.net^
 ||fuelinspector.com^
 ||fuelreaction.com^
+||fullpeek.com^
 ||fullrestore.net^
 ||fumblingform.com^
 ||functionalcrown.com^
 ||functionalfeather.com^
 ||fundguidebook.com^
+||fundsrevealed.com^
 ||funkpit.com^
 ||funnyhobby.com^
 ||funoverbored.com^
@@ -9379,6 +9381,7 @@ omni.soundestlink.com$image
 ||suggestionbridge.com^
 ||sulkycook.com^
 ||summerobject.com^
+||summerroofer.com^
 ||sunflaggroup.com^
 ||sunlong.net^
 ||sunnylettings.com^

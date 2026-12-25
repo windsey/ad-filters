@@ -535297,6 +535297,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||gtahub.st/_r/api/track|
 ||api.atomicmail.io/v*/users/analytics/
 ||api.atomicmail.io/v*/nudges/visit
 ||console.aws.amazon.com/panoramaroute|
@@ -551376,11 +551377,13 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||fuelfever.net^
 ||fuelinspector.com^
 ||fuelreaction.com^
+||fullpeek.com^
 ||fullrestore.net^
 ||fumblingform.com^
 ||functionalcrown.com^
 ||functionalfeather.com^
 ||fundguidebook.com^
+||fundsrevealed.com^
 ||funkpit.com^
 ||funnyhobby.com^
 ||funoverbored.com^
@@ -552865,6 +552868,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||suggestionbridge.com^
 ||sulkycook.com^
 ||summerobject.com^
+||summerroofer.com^
 ||sunflaggroup.com^
 ||sunlong.net^
 ||sunnylettings.com^
