@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-25T13:33:30.872Z
+! Last modified: 2026-12-25T22:45:58.198Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -114083,6 +114083,7 @@
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||m-tag.tver.jp^
 ||pa.cdn.uis.awsstatic.com^
 ||monitoring.senpai.house^
 ||px.washingtonpost.com^
@@ -126246,6 +126247,7 @@ dlsdk.appsflyer.com^
 ||goblinindex.com^
 ||godseedband.com^
 ||goldfishgrowth.com^
+||goldrevue.com^
 ||goldstudies.com^
 ||golfcartlaws.com^
 ||golfersrow.com^
@@ -126328,6 +126330,7 @@ dlsdk.appsflyer.com^
 ||healthyclad.com^
 ||heartbreakingmind.com^
 ||hearthow.com^
+||heateon.com^
 ||heathstyle.com^
 ||heatrave.com^
 ||heavydetail.com^
@@ -126339,6 +126342,7 @@ dlsdk.appsflyer.com^
 ||helpingbits.com^
 ||hensonempire.com^
 ||heycomputers.com^
+||heycrate.com^
 ||heyhotshots.com^
 ||hfc195b.com^
 ||higherhub.com^
@@ -126374,6 +126378,7 @@ dlsdk.appsflyer.com^
 ||hospitablehall.com^
 ||hospitablehat.com^
 ||hostchutney.com^
+||hostwaves.com^
 ||hotelcloset.com^
 ||houseahoy.com^
 ||housewheels.com^
@@ -127834,6 +127839,7 @@ dlsdk.appsflyer.com^
 ||tradedeli.com^
 ||traderbyte.com^
 ||tradetooth.com^
+||trailsec.com^
 ||trainingreality.com^
 ||trainyourlab.com^
 ||tranquilcan.com^
@@ -127977,6 +127983,7 @@ dlsdk.appsflyer.com^
 ||wackysketch.com^
 ||wafflemakers.net^
 ||waitingnumber.com^
+||walkingsmiles.com^
 ||walkourworld.com^
 ||wanmatures.com^
 ||wantingwindow.com^
