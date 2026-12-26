@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-26T05:41:20.090Z
+! Last modified: 2026-12-26T12:51:46.856Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,7 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||npmcache.com^
 ||tracker-ec-force.com^
 ||g4blin.ru^
 ||rmetrics.ru^
@@ -125187,6 +125188,7 @@ dlsdk.appsflyer.com^
 ||agonyshark.com^
 ||agreeablearch.com^
 ||agreeabletouch.com^
+||ahaphim.com^
 ||aheadday.com^
 ||aheadgrow.com^
 ||ahousewaits.com^
@@ -125258,6 +125260,7 @@ dlsdk.appsflyer.com^
 ||aspiringapples.com^
 ||aspiringattempt.com^
 ||aspiringtoy.com^
+||assistingauto.com^
 ||assuredroute.com^
 ||astonishingfood.com^
 ||astralhustle.com^
@@ -125320,6 +125323,7 @@ dlsdk.appsflyer.com^
 ||basketballbelieve.com^
 ||baskettexture.com^
 ||bastingart.com^
+||bathchannel.com
 ||battleburst.com^
 ||battlekite.com^
 ||bawdybalance.com^

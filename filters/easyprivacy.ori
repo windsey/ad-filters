@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612260532
+! Version: 202612261238
 ! Title: EasyPrivacy
-! Last modified: 26 Dec 2026 05:32 UTC
+! Last modified: 26 Dec 2026 12:38 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 0f622c7396c17230e4e37d676442b2577d3ce1ac
+! Commit: 1691a400292b4986d57b8d3cfcfa65df1c61f9cc
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -3028,6 +3028,7 @@
 ://cmpworker.
 ://collect.*/pageview
 ://collector.*/event
+://cp.*/now.js
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
@@ -6901,6 +6902,7 @@ omni.soundestlink.com$image
 ||agonyshark.com^
 ||agreeablearch.com^
 ||agreeabletouch.com^
+||ahaphim.com^
 ||aheadday.com^
 ||aheadgrow.com^
 ||ahousewaits.com^
@@ -6972,6 +6974,7 @@ omni.soundestlink.com$image
 ||aspiringapples.com^
 ||aspiringattempt.com^
 ||aspiringtoy.com^
+||assistingauto.com^
 ||assuredroute.com^
 ||astonishingfood.com^
 ||astralhustle.com^
@@ -7034,6 +7037,7 @@ omni.soundestlink.com$image
 ||basketballbelieve.com^
 ||baskettexture.com^
 ||bastingart.com^
+||bathchannel.com
 ||battleburst.com^
 ||battlekite.com^
 ||bawdybalance.com^
@@ -16916,6 +16920,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||impressions.svc.abillion.com^
 ||improve.tempest.com^
 ||in.brilliant.org^
+||incogni.com/api/web-vitals
+||incogni.com/fpomup/
 ||indeed.com/cmp/_rpc/dwell-log?
 ||indeed.com/cmp/_rpc/flog
 ||indeed.com/cmp/_rpc/logentry
@@ -56408,6 +56414,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||muragon.com/js/normal/gtag-event.js
 ||mwed.jp/assets/packs/js/measurements/
 ||mxmkitchen.com/in/pcl/track.php
+||nasubi-no-oniwa.com/daitai/measure.js
 ||netkeiba.com/img.dir//ndtracker/
 ||next.rikunabi.com/api/logRecommendRealtimeI2AV2
 ||nhk.or.jp/mpulse/boomerang/
