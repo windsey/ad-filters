@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-25T22:46:01.032Z
+! Last modified: 2026-12-26T05:41:23.008Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -147,7 +147,6 @@
 ||flow.sec.miui.com^
 ||gamebox.sec.miui.com^
 ||mazu.sec.miui.com^
-||p.sec.miui.com^
 ||port.sec.miui.com^
 ||proxy.sec.miui.com^
 ||srv.sec.miui.com^

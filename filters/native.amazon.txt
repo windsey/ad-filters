@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-25T22:45:58.737Z
+! Last modified: 2026-12-26T05:41:20.640Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -142,7 +142,6 @@
 ||assoc-msdk-cn.amazon-adsystem.com^
 ||assoc-msdk-eu.amazon-adsystem.com^
 ||assoc-msdk-us.amazon-adsystem.com^
-||at-beta.amazon-adsystem.com^
 ||at-gamma-us-east.amazon-adsystem.com^
 ||at-us-east.amazon-adsystem.com^
 ||atfe.amazon-adsystem.com^

@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-25T22:46:00.825Z
+! Last modified: 2026-12-26T05:41:22.797Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -310,7 +310,6 @@
 ||diagnostics-eudb.office.com^
 ||measure.office.com^
 ||measure.office.net^
-||measure.office.net.intern.schreinereistumpf.de^
 ||tracker.flightview.com.trafficmanager.net^
 ||events.data.trafficmanager.net^
 ||vortex.data.trafficmanager.net^
@@ -346,7 +345,6 @@
 ||irreverselookuptm.trafficmanager.net^
 ||ism-telemetry.trafficmanager.net^
 ||legacywatson.trafficmanager.net^
-||o365diagtelemetry.trafficmanager.net^
 ||office-events-data.trafficmanager.net^
 ||oms-analytics.trafficmanager.net^
 ||pixel-sync.trafficmanager.net^
