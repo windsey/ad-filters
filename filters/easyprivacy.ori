@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612280542
+! Version: 202612281606
 ! Title: EasyPrivacy
-! Last modified: 28 Dec 2026 05:42 UTC
+! Last modified: 28 Dec 2026 16:06 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 689028a5be79a4ec45ee0b62032cc1f1d7543955
+! Commit: 9ceeed217eab666a62f794f71f3a19847b2316bc
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7251,6 +7251,8 @@ omni.soundestlink.com$image
 ||captivatingpanorama.com^
 ||captivatingperformance.com^
 ||carbongarden.net^
+||carcheetah.com^
+||carconqueror.com^
 ||cardcoyote.com^
 ||cardmanor.com^
 ||cardmethod.com^
@@ -8327,6 +8329,7 @@ omni.soundestlink.com$image
 ||longingtrees.com^
 ||longloops.com^
 ||looprecycled.com^
+||loopsknitting.com^
 ||loosecase.com^
 ||looseloaf.com^
 ||looseunits.com^
@@ -8798,6 +8801,7 @@ omni.soundestlink.com$image
 ||pricklypollution.com^
 ||prideproms.com^
 ||princessbeak.com^
+||printasylum.com^
 ||pristinecanyon.com^
 ||pristinegale.com^
 ||privyrecords.com^
@@ -8838,6 +8842,7 @@ omni.soundestlink.com$image
 ||puppetcorp.com^
 ||puppiesart.com^
 ||purebloom.net^
+||puritytowers.com^
 ||purposepipe.com^
 ||pursuitwomen.com^
 ||q20jqurls0y7gk8.info^
@@ -9171,6 +9176,7 @@ omni.soundestlink.com$image
 ||siliconslow.com^
 ||siliconuser.com^
 ||silkyslumber.com^
+||sillyconfusion.com^
 ||sillyscrew.com^
 ||simplenaming.com^
 ||simplesafari.com^
@@ -15469,6 +15475,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||t.seesaa.net^
 ||tag.cribnotes.jp^
 ||tag.eisa.mercari.com^
+||tag.flvcdn.net/ltag.js
 ||tag.flvcdn.net/lytag.js
 ||targeting.focas.jp^
 ||tetori-colorme.com/share/js/tracking.js
