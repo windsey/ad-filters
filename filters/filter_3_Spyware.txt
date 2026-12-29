@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-28T16:23:03.242Z
+! Last modified: 2026-12-29T23:27:30.832Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,9 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||analytics2.truyen-hentai.com^
+||track.bidgx.com^
+||srv.bidgx.com^
 ||px.brandsystem.group^
 ||npmcache.com^
 ||tracker-ec-force.com^
@@ -115931,6 +115934,14 @@
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||trk2.peatix.com^
+||gif.mb.softbank.jp^
+||kuronekoyamato.webcas.net^
+||ml7.baitoru.com^
+||auth.rainbet.com^
+||auth.rbg.gg^
+||metrics.rbg.gg^
+||realcontent.fprime.at^
 ||evt.uchi.ru^
 ||m-tag.tver.jp^
 ||pa.cdn.uis.awsstatic.com^
@@ -125870,6 +125881,8 @@ dlsdk.appsflyer.com^
 ||int.vaicore.xyz^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
+||event.ssp.taxssp.com^
+||tra-*.free-reels.com^
 ||hermes-api.learnings.ai^
 ||log.elementagames.com^
 ||evt.red-conversion.com^
@@ -127382,10 +127395,12 @@ dlsdk.appsflyer.com^
 ||carbongarden.net^
 ||carcheetah.com^
 ||carconqueror.com^
+||cardcolleague.com^
 ||cardcoyote.com^
 ||cardmanor.com^
 ||cardmethod.com^
 ||cardproducer.com^
+||cardscouting.com^
 ||carefuldolls.com^
 ||cargrasp.com^
 ||caringcast.com^
@@ -127456,6 +127471,7 @@ dlsdk.appsflyer.com^
 ||cinemafair.com^
 ||circascope.com^
 ||circlelevel.com^
+||cispromos.com^
 ||citizensactive.com^
 ||citydeal.net^
 ||clammychicken.com^
@@ -128074,6 +128090,7 @@ dlsdk.appsflyer.com^
 ||geckohost.net^
 ||geekactive.com^
 ||geekbackyard.com^
+||geekexcess.com^
 ||gemlithium.com^
 ||gemorganic.com^
 ||generalprose.com^
@@ -128534,6 +128551,7 @@ dlsdk.appsflyer.com^
 ||masseurexpress.com^
 ||massivemark.com^
 ||masterenter.com^
+||matelike.com^
 ||materialisticmoon.com^
 ||materialmilk.com^
 ||materialparcel.com^
@@ -128787,6 +128805,7 @@ dlsdk.appsflyer.com^
 ||owlthegoodies.com^
 ||owltin.com^
 ||oxygenfuse.com^
+||packetgarden.com^
 ||paidjourneys.com^
 ||pailcrime.com^
 ||pailpatch.com^
@@ -128850,7 +128869,9 @@ dlsdk.appsflyer.com^
 ||piquantpigs.com^
 ||piquantprice.com^
 ||piquantvortex.com^
+||piratekarma.com^
 ||pitmanmusic.com^
+||pitykitty.com^
 ||pivotfresh.com^
 ||pixeledhub.com^
 ||pixelmoonstudio.com^
@@ -128876,6 +128897,7 @@ dlsdk.appsflyer.com^
 ||pluckypocket.com^
 ||pluckyzone.com^
 ||pluggedlabs.com^
+||pluginsforyou.com^
 ||pluxpdzouwubj.space^
 ||pocketfaucet.com^
 ||podname.com^
@@ -129091,6 +129113,7 @@ dlsdk.appsflyer.com^
 ||retrievemint.com^
 ||retrocrypt.com^
 ||retrorays.com^
+||retrorecap.com^
 ||reversetickets.com^
 ||reviewacousticguitar.com^
 ||revivalvoice.com^
@@ -129278,6 +129301,7 @@ dlsdk.appsflyer.com^
 ||shirtsidewalk.com^
 ||shiveringspot.com^
 ||shiverscissors.com^
+||shoalgames.com^
 ||shockinggrass.com^
 ||shockingship.com^
 ||shoeboxclubhouse.com^
@@ -129291,6 +129315,7 @@ dlsdk.appsflyer.com^
 ||sicksmash.com^
 ||siderain.com^
 ||sidetrades.com^
+||sierraflow.net^
 ||sierrakermit.com^
 ||sigmawizard.com^
 ||signalartists.com^
@@ -129420,6 +129445,7 @@ dlsdk.appsflyer.com^
 ||specialtypin.com^
 ||speciesjewelry.com^
 ||spectacularstamp.com^
+||speedhelper.com^
 ||speedmethod.com^
 ||speedysteaks.com^
 ||spellingthoughts.com^
@@ -129578,6 +129604,7 @@ dlsdk.appsflyer.com^
 ||supportwaves.com^
 ||surfacesmedia.com^
 ||surfform.com^
+||surfingfor.com^
 ||surftogether.net^
 ||sushivolant.com^
 ||sustaindenim.com^
@@ -129678,6 +129705,7 @@ dlsdk.appsflyer.com^
 ||thomastorch.com^
 ||thoseshades.com^
 ||thoughtlessknot.com^
+||threeaxioms.com^
 ||threechurch.com^
 ||threetruck.com^
 ||thriftyguru.com^
@@ -129711,6 +129739,7 @@ dlsdk.appsflyer.com^
 ||toolcapital.com^
 ||toolforthought.com^
 ||topcrazypress.com^
+||topfishingadvice.com^
 ||topicalcartel.com^
 ||topicjungle.com^
 ||topicspin.com^
@@ -129836,6 +129865,7 @@ dlsdk.appsflyer.com^
 ||verybark.com^
 ||verybinary.com^
 ||verybouncy.com^
+||vesselposition.com^
 ||vibrantcelebration.com^
 ||vibrantgale.com^
 ||vibranthaven.com^

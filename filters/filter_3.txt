@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-28T16:23:00.811Z
+! Last modified: 2026-12-29T23:27:28.841Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -2881,6 +2881,7 @@
 ||sicksmash.com^
 ||signalayer.com^
 ||signalszone.com^
+||sillyconfusion.com^
 ||sillyscrew.com^
 ||silvermob.com^
 ||simpleanalytics.io^

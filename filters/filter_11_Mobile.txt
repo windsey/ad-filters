@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-28T16:22:51.280Z
+! Last modified: 2026-12-29T23:27:20.892Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -87,6 +87,11 @@
 ||startup.mobile.yandex.net^
 ||startup.mobile.webvisor.com^
 ||startup-mobile.ap.yandex-net.ru^
+||rtbai.com^
+||taxssp.com^
+||adx.frumdle.com^
+||ssp.taxsdk.com^
+||ssp.taxsdkgo.com^
 ||acobt.tech^
 ||adeeply.ru^
 ||cizaa.tech^
