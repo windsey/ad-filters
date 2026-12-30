@@ -171516,6 +171516,9 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+gadgetsnow.indiatimes.com##div[data-socialwidgetstartmsid] > div[class]:not([id]) > div:has(> .wdt-taboola)
+||duetdisplay.com/api/track-landing-view?
+||duetdisplay.com/js/landing-analytics.js
 ||capi.connatix.com/metrics/$important
 ||ins.connatix.com/*/insights$important
 ||lightning-recommend.io/api/*/tracking/
@@ -187318,6 +187321,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||distributionpocket.com^
 ||distributiontomatoes.com^
 ||disturbedquiet.com^
+||divadd.com^
 ||dockdigestion.com^
 ||dockerverse.com^
 ||documentstock.com^
@@ -187359,6 +187363,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||dualping.com^
 ||duckshelf.com^
 ||duetcode.com^
+||durablepromo.com^
 ||dusthorses.com^
 ||dustydime.com^
 ||dustyhammer.com^
@@ -187805,6 +187810,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||helpflame.com^
 ||helpingbits.com^
 ||hensonempire.com^
+||hexcask.com^
 ||heycomputers.com^
 ||heycrate.com^
 ||heyhotshots.com^
@@ -188578,6 +188584,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||puritytowers.com^
 ||purposepipe.com^
 ||pursuitwomen.com^
+||pyramidarts.net^
 ||q20jqurls0y7gk8.info^
 ||quadquality.com^
 ||quantifygolf.com^
@@ -188850,6 +188857,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||sendingspire.com^
 ||seniordynamic.com^
 ||senscal.com^
+||sensorysurvey.com^
 ||sentinelp.com^
 ||sentrymagic.com^
 ||separatesort.com^
