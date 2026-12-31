@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-12-30T23:38:01.099Z
+! Last modified: 2026-12-31T23:27:18.462Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -10,6 +10,7 @@
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||dm.slim02.jp^
 ||analytics2.truyen-hentai.com^
 ||track.bidgx.com^
 ||srv.bidgx.com^
@@ -115941,6 +115942,13 @@
 ||auth.rainbet.com^
 ||auth.rbg.gg^
 ||metrics.rbg.gg^
+||matt.mercadolibre.com.mx^
+||melidata.mercadolibre.com^
+||melidata.mercadopago.com^
+||melidata.mercadopago.com.mx^
+||melidata.mercadoshops.com.mx^
+||melidata.metroscubicos.com.mx^
+||mssevents.mercadolibre.com.mx^
 ||realcontent.fprime.at^
 ||evt.uchi.ru^
 ||m-tag.tver.jp^
@@ -127106,6 +127114,7 @@ dlsdk.appsflyer.com^
 ||antcarter.com^
 ||anxiousapples.com^
 ||apeorganics.com^
+||apextheme.com^
 ||applocus.com^
 ||applyless.com^
 ||appsecstudio.com^
@@ -127202,6 +127211,7 @@ dlsdk.appsflyer.com^
 ||beasthabits.com^
 ||beautifulrope.com^
 ||beautylulu.com^
+||becksted.net^
 ||becomemummy.com^
 ||beddingdownbaby.com^
 ||bedsberry.com^
@@ -127309,6 +127319,7 @@ dlsdk.appsflyer.com^
 ||borefee.com^
 ||boringberry.com^
 ||boringpirate.com^
+||botanicalray.com^
 ||bouncyproperty.com^
 ||boundarybusiness.com^
 ||boundlessargument.com^
@@ -127328,6 +127339,7 @@ dlsdk.appsflyer.com^
 ||breezybright.com^
 ||breezygrove.com^
 ||brewthing.com^
+||brewtropic.com^
 ||brianwould.com^
 ||brighttoe.com^
 ||briskedge.net^
@@ -127587,6 +127599,7 @@ dlsdk.appsflyer.com^
 ||couponbright.com^
 ||couponrail.com^
 ||courageousbaby.com^
+||coursecolors.com^
 ||coverlayer.com^
 ||cowbelltime.com^
 ||cowboyskid.com^
@@ -128042,6 +128055,7 @@ dlsdk.appsflyer.com^
 ||fourlevelsgame.com^
 ||fourpawsahead.com^
 ||foxlagoon.com^
+||foxstacks.net^
 ||frailfruit.com^
 ||framebanana.com^
 ||franksfloral.com^
@@ -128059,6 +128073,7 @@ dlsdk.appsflyer.com^
 ||friendlylook.com^
 ||friskyfever.com^
 ||frogator.com^
+||fromscratchmag.com^
 ||fronttoad.com^
 ||frozekitchen.com^
 ||frugalfiestas.com^
@@ -128070,6 +128085,7 @@ dlsdk.appsflyer.com^
 ||fullpeek.com^
 ||fullrestore.net^
 ||fumblingform.com^
+||funbabyshower.com^
 ||functionalcrown.com^
 ||functionalfeather.com^
 ||fundguidebook.com^
@@ -128119,6 +128135,7 @@ dlsdk.appsflyer.com^
 ||gistbecause.com^
 ||gitcrumbs.com^
 ||givevacation.com^
+||gladiatordab.com^
 ||gladysway.com^
 ||glamhawk.com^
 ||glasscoyote.com^
@@ -128394,6 +128411,7 @@ dlsdk.appsflyer.com^
 ||kartbarriersystem.com^
 ||keenquill.com^
 ||kernellife.com^
+||keyclubs.com^
 ||keymono.net^
 ||kidpowers.com^
 ||kidrobotgames.com^
@@ -129175,6 +129193,7 @@ dlsdk.appsflyer.com^
 ||rubymoonwinery.com^
 ||rubyswinehouse.com^
 ||ruralrobin.com^
+||rushkit.net^
 ||rusticfrench.com^
 ||rusticprice.com^
 ||ruthlessdegree.com^
@@ -129261,6 +129280,7 @@ dlsdk.appsflyer.com^
 ||secretspiders.com^
 ||secretturtle.com^
 ||securityannex.net^
+||seecoderun.com^
 ||seedscissors.com^
 ||seekingdreams.com^
 ||seekingquest.com^
@@ -129381,6 +129401,7 @@ dlsdk.appsflyer.com^
 ||slopesoap.com^
 ||smallershops.com^
 ||smartbuildnow.com^
+||smartlifecafe.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -129455,6 +129476,7 @@ dlsdk.appsflyer.com^
 ||specialreview.net^
 ||specialscissors.com^
 ||specialtypin.com^
+||specialyeti.com^
 ||speciesjewelry.com^
 ||spectacularstamp.com^
 ||speedhelper.com^
@@ -129896,6 +129918,7 @@ dlsdk.appsflyer.com^
 ||viowrel.com^
 ||viralfoodie.net^
 ||virtualvincent.com^
+||visitthefix.com^
 ||vistacool.net^
 ||visualcommservices.com^
 ||vividcache.com^
