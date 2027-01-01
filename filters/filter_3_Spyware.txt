@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2027-01-01T06:36:03.992Z
+! Last modified: 2027-01-01T19:45:33.936Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -115935,6 +115935,7 @@
 ||countly-
 ||incoming.telemetry.mozilla.org^
 |piwik.
+||s-cdn.anthropic.com^
 ||trk2.peatix.com^
 ||gif.mb.softbank.jp^
 ||kuronekoyamato.webcas.net^
@@ -127262,6 +127263,7 @@ dlsdk.appsflyer.com^
 ||billtable.com^
 ||binarycrest.com^
 ||binarykite.com^
+||binaryshine.com^
 ||binspiredtees.com^
 ||biocatalysts.net^
 ||biologylog.com^
@@ -127392,6 +127394,7 @@ dlsdk.appsflyer.com^
 ||calmstudent.com^
 ||calvarycards.com^
 ||calypsocapsule.com^
+||camelean.com^
 ||camelsfestival.com^
 ||camelspark.com^
 ||campcounselor.net^
@@ -127511,6 +127514,7 @@ dlsdk.appsflyer.com^
 ||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
+||clustershy.com^
 ||clutchcourses.com^
 ||coachingalerts.com^
 ||coachingprep.com^
@@ -127746,6 +127750,7 @@ dlsdk.appsflyer.com^
 ||discjockeys.net^
 ||discopond.com^
 ||discreetfield.com^
+||discreetmath.com^
 ||discreetquarter.com^
 ||discusfishinfo.com^
 ||dispeldesign.com^
@@ -127910,6 +127915,7 @@ dlsdk.appsflyer.com^
 ||fabulousbooking.com^
 ||facilitatebreakfast.com^
 ||fadedsnow.com^
+||faileveryday.com^
 ||fairfeeling.com^
 ||fairiesbranch.com^
 ||fairygaze.com^
@@ -128292,6 +128298,7 @@ dlsdk.appsflyer.com^
 ||hostwaves.com^
 ||hotelcloset.com^
 ||houseahoy.com^
+||houseinto.com^
 ||housewheels.com^
 ||howdoesthislook.com^
 ||howglam.com^
@@ -128556,6 +128563,7 @@ dlsdk.appsflyer.com^
 ||manateemotors.com^
 ||mandalafairy.com^
 ||mangamad.com^
+||mangopinion.com^
 ||manilazoo.com^
 ||mansempire.com^
 ||mansionroar.com^
@@ -128941,6 +128949,7 @@ dlsdk.appsflyer.com^
 ||poisedfuel.com^
 ||poisedpig.com^
 ||poisonoussnakes.com^
+||poketrials.com^
 ||polishedcrescent.com^
 ||polishedfolly.com^
 ||politeplanes.com^

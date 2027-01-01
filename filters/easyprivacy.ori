@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202701010614
+! Version: 202701011940
 ! Title: EasyPrivacy
-! Last modified: 01 Jan 2027 06:14 UTC
+! Last modified: 01 Jan 2027 19:40 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 67e63999cb9adb5df7a2b0c86f3451e96c2e255f
+! Commit: 5c445d6f7ba8aba857483be1f1eba8b502684a44
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7116,6 +7116,7 @@ omni.soundestlink.com$image
 ||billtable.com^
 ||binarycrest.com^
 ||binarykite.com^
+||binaryshine.com^
 ||binspiredtees.com^
 ||biocatalysts.net^
 ||biologylog.com^
@@ -7246,6 +7247,7 @@ omni.soundestlink.com$image
 ||calmstudent.com^
 ||calvarycards.com^
 ||calypsocapsule.com^
+||camelean.com^
 ||camelsfestival.com^
 ||camelspark.com^
 ||campcounselor.net^
@@ -7365,6 +7367,7 @@ omni.soundestlink.com$image
 ||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
+||clustershy.com^
 ||clutchcourses.com^
 ||coachingalerts.com^
 ||coachingprep.com^
@@ -7600,6 +7603,7 @@ omni.soundestlink.com$image
 ||discjockeys.net^
 ||discopond.com^
 ||discreetfield.com^
+||discreetmath.com^
 ||discreetquarter.com^
 ||discusfishinfo.com^
 ||dispeldesign.com^
@@ -7764,6 +7768,7 @@ omni.soundestlink.com$image
 ||fabulousbooking.com^
 ||facilitatebreakfast.com^
 ||fadedsnow.com^
+||faileveryday.com^
 ||fairfeeling.com^
 ||fairiesbranch.com^
 ||fairygaze.com^
@@ -8146,6 +8151,7 @@ omni.soundestlink.com$image
 ||hostwaves.com^
 ||hotelcloset.com^
 ||houseahoy.com^
+||houseinto.com^
 ||housewheels.com^
 ||howdoesthislook.com^
 ||howglam.com^
@@ -8410,6 +8416,7 @@ omni.soundestlink.com$image
 ||manateemotors.com^
 ||mandalafairy.com^
 ||mangamad.com^
+||mangopinion.com^
 ||manilazoo.com^
 ||mansempire.com^
 ||mansionroar.com^
@@ -8797,6 +8804,7 @@ omni.soundestlink.com$image
 ||poisedfuel.com^
 ||poisedpig.com^
 ||poisonoussnakes.com^
+||poketrials.com^
 ||polishedcrescent.com^
 ||polishedfolly.com^
 ||politeplanes.com^
@@ -16406,7 +16414,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||chartkidmatt.com/page_view
 ||chase.com/apps/services/clientBeacon.html
 ||chat.deepseek.com/api/v0/telemetry
-||chat.deepseek.com/static/fp.min.js
 ||chat.groq.com/global_stats
 ||chatfuel.com/cf-analytics/
 ||chatgpt.com/awe/api/v2/rum^$ping,xmlhttprequest
@@ -17707,7 +17714,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||run.app/events$domain=imgur.com|worldstar.com|worldstarhiphop.com
 ||rv.modanisa.com^$script
 ||rvo-cohesion.healthline.com^
-||s-cdn.anthropic.com/s.js
+||s-cdn.anthropic.com^
 ||s.dreamhost.com/67ead4DfmU/
 ||s.gofile.io^
 ||s.infogram.com^

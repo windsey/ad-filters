@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2027-01-01T06:36:01.475Z
+! Last modified: 2027-01-01T19:45:32.422Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -1473,6 +1473,7 @@
 ||directaclick.com^
 ||directorym.com^
 ||discountclick.com^
+||discover-tech.io^
 ||discreetfield.com^
 ||displayvertising.com^
 ||disqusads.com^
@@ -2080,7 +2081,6 @@
 ||linksoutside.com^
 ||linkstable.com^
 ||linkstorms.com^
-||linkswaper.com^
 ||linksynergy.com^
 ||linktarget.com^
 ||linkvertise.com^
