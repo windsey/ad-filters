@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202701020547
+! Version: 202701021310
 ! Title: EasyPrivacy
-! Last modified: 02 Jan 2027 05:47 UTC
+! Last modified: 02 Jan 2027 13:10 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 6988014e45b789c43bd509b549a230c00b874ed6
+! Commit: 251455bc4f373c2bf4740016850cb2163c867a0f
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -7450,6 +7450,7 @@ omni.soundestlink.com$image
 ||cosmicsculptor.com^
 ||cosmosjackson.com^
 ||cosplaygalaxy.com^
+||costatips.com^
 ||costumeoffers.com^
 ||costwinner.com^
 ||countercommon.com^
@@ -7693,6 +7694,7 @@ omni.soundestlink.com$image
 ||elasticchange.com^
 ||elderlytown.com^
 ||elegantboulevard.com^
+||elfbean.com^
 ||elitealb.com^
 ||elusivebreeze.com^
 ||elusivecascade.com^
@@ -8066,6 +8068,7 @@ omni.soundestlink.com$image
 ||guildalpha.com^
 ||guiltlessbasketball.com^
 ||gulliblegrip.com^
+||guruinsiders.com^
 ||gustocooking.com^
 ||gustygrandmother.com^
 ||haikusoap.com^
@@ -8891,6 +8894,7 @@ omni.soundestlink.com$image
 ||purposepipe.com^
 ||pursuitwomen.com^
 ||pyramidarts.net^
+||pythonedge.com^
 ||q20jqurls0y7gk8.info^
 ||quadquality.com^
 ||quantifygolf.com^
